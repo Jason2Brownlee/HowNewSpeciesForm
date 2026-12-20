@@ -7,3 +7,5 @@ One short entry per chapter. Keep the distinction, figure and handoff that later
 02 — A separately evolving population lineage is the working definition; appearance, ecology, DNA, field mating and controlled crosses are distinct tests (Table 2.1). Handoff: how repeated successful exchange maintains cohesion.
 
 03 — Movement is opportunity, successful inheritance is gene flow; local selection and drift can oppose exchange, while recombination changes associations rather than allele identities. Figs. 3.1–3.2 trace transmission and crossover. Handoff: remove contact and later restore it.
+
+04 — Geographic isolation removes exchange, not the causes of divergence; initial sampling, drift, selection and elapsed time do not determine reproductive isolation at reunion. Fig. 4.1 replays fusion, persistent differentiation with exchange, and little exchange. Handoff: can different ways of feeding create barriers without geography?

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="660" viewBox="0 0 720 660">
+<title>Three alternative futures after geographic separation</title>
+<rect width="720" height="660" fill="white"/>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto-start-reverse"><path d="M0 0L6 3L0 6" fill="none" stroke="#202020" stroke-width="1"/></marker></defs>
+<text x="360" y="30" font-family="Arial, sans-serif" font-size="23" text-anchor="middle" fill="#202020">Generations →</text>
+<text x="104" y="70" font-family="Arial, sans-serif" font-size="23" text-anchor="middle" fill="#202020">One population</text>
+<text x="310" y="70" font-family="Arial, sans-serif" font-size="23" text-anchor="middle" fill="#202020">Separated</text>
+<text x="555" y="70" font-family="Arial, sans-serif" font-size="23" text-anchor="middle" fill="#202020">Contact restored</text>
+<text x="360" y="112" font-family="Arial, sans-serif" font-size="25" text-anchor="middle" fill="#202020">Fusion</text>
+<rect x="216" y="135" width="210" height="100" fill="#ededed"/>
+<path d="M45 185H170 Q210 185 238 160 H426" fill="none" stroke="#202020" stroke-width="3"  />
+<path d="M170 185Q210 185 238 210 H426" fill="none" stroke="#202020" stroke-width="3"  />
+<path d="M426 160 Q500 160 555 185H675" fill="none" stroke="#202020" stroke-width="3"  />
+<path d="M426 210 Q500 210 555 185" fill="none" stroke="#202020" stroke-width="3"  />
+<path d="M454 166V204" fill="none" stroke="#202020" stroke-width="2"  marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+<path d="M490 166V204" fill="none" stroke="#202020" stroke-width="2"  marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+<path d="M28 260H692" fill="none" stroke="#202020" stroke-width="1"  />
+<text x="360" y="302" font-family="Arial, sans-serif" font-size="25" text-anchor="middle" fill="#202020">Persistent contrast</text>
+<rect x="216" y="325" width="210" height="100" fill="#ededed"/>
+<path d="M45 375H170 Q210 375 238 350 H426" fill="none" stroke="#202020" stroke-width="3"  />
+<path d="M170 375Q210 375 238 400 H426" fill="none" stroke="#202020" stroke-width="3"  />
+<path d="M426 350H675" fill="none" stroke="#202020" stroke-width="3"  />
+<path d="M426 400H675" fill="none" stroke="#202020" stroke-width="3"  />
+<path d="M548 355V395" fill="none" stroke="#202020" stroke-width="2" stroke-dasharray="5 5" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+<path d="M28 450H692" fill="none" stroke="#202020" stroke-width="1"  />
+<text x="360" y="492" font-family="Arial, sans-serif" font-size="25" text-anchor="middle" fill="#202020">Little or no exchange</text>
+<rect x="216" y="515" width="210" height="100" fill="#ededed"/>
+<path d="M45 565H170 Q210 565 238 540 H426" fill="none" stroke="#202020" stroke-width="3"  />
+<path d="M170 565Q210 565 238 590 H426" fill="none" stroke="#202020" stroke-width="3"  />
+<path d="M426 540H675" fill="none" stroke="#202020" stroke-width="3"  />
+<path d="M426 590H675" fill="none" stroke="#202020" stroke-width="3"  />
+<text x="360" y="630" font-family="Arial, sans-serif" font-size="21" text-anchor="middle" fill="#202020">Grey: geographic barrier  ·  Arrows: gene flow</text>
+</svg>

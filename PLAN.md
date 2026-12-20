@@ -74,13 +74,13 @@ Extra: None (locate an accessible primary study with temporal sampling of a hybr
 
 For 12, find evidence distinguishing a maintained hybrid zone from a transient mixture or moving boundary. Record sampling dates, spatial clines, evidence for exchange and the limits of inferring previous isolation. Add a short entry to work/topics/space.md and a source note. Coordinate with lit-barriers for reinforcement rather than duplicating that task.
 
-### [ ] lit-ecology · Lit · Medium · Food, habitat and timing
+### [x] lit-ecology · Lit · Medium · Food, habitat and timing
 
 Extra: Selected ecological speciation review and apple maggot fly or stickleback field studies.
 
 Prepare work/topics/ecology.md for 05–07 and 10. Trace ecological differences through survival, timing, encounter rates and mating. Identify directly measured links and credible alternatives. Find a useful partial split and evidence for or against ongoing gene flow.
 
-### [ ] ch04 · Chapter · Medium · Separation
+### [x] ch04 · Chapter · Medium · Separation
 
 Extra: None.
 

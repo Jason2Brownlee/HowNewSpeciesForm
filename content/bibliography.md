@@ -15,6 +15,10 @@ Mary Ann Clark, Jung Choi and Matthew Douglas. 2018. *Biology 2e*. OpenStax, Ric
 
 Kevin de Queiroz. 2007. “Species Concepts and Species Delimitation.” *Systematic Biology* 56, 879–886. [DOI](https://doi.org/10.1080/10635150701701083)
 
+## Fitzpatrick, Fordyce and Gavrilets (2009) {#fitzpatrick-2009-geography}
+
+B. M. Fitzpatrick, J. A. Fordyce and S. Gavrilets. 2009. “Pattern, process and geographic modes of speciation.” *Journal of Evolutionary Biology* 22, 2342–2347. [DOI](https://doi.org/10.1111/j.1420-9101.2009.01833.x)
+
 ## Grant and Grant (2009) {#grant-2009-contact}
 
 Peter R. Grant and B. Rosemary Grant. 2009. “The secondary contact phase of allopatric speciation in Darwin’s finches.” *Proceedings of the National Academy of Sciences* 106, 20141–20148. [DOI](https://doi.org/10.1073/pnas.0911761106)
@@ -30,3 +34,7 @@ Geoffrey E. Hill and Robert M. Zink. 2018. “Hybrid speciation in birds, with s
 ## Lamichhaney et al. (2018) {#lamichhaney-2018-hybrid}
 
 Sangeet Lamichhaney, Fan Han, Matthew T. Webster, Leif Andersson, B. Rosemary Grant and Peter R. Grant. 2018. “Rapid hybrid speciation in Darwin’s finches.” *Science* 359, 224–228. [DOI](https://doi.org/10.1126/science.aao4593)
+
+## Taylor et al. (2006) {#taylor-2006-enos}
+
+E. B. Taylor, J. W. Boughman, M. Groenenboom, M. Sniatynski, D. Schluter and J. L. Gow. 2006. “Speciation in reverse: morphological and genetic evidence of the collapse of a three-spined stickleback (Gasterosteus aculeatus) species pair.” *Molecular Ecology* 15, 343–355. [DOI](https://doi.org/10.1111/j.1365-294X.2005.02794.x)

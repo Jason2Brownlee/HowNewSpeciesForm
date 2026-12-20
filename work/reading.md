@@ -43,6 +43,8 @@ Upload: Dolph Schluter (2009), Evidence for ecological speciation and its altern
 - Essential — Jeffrey L. Feder et al. (1994), *Host fidelity is an effective premating barrier between sympatric races of the apple maggot fly*. [DOI](https://doi.org/10.1073/pnas.91.17.7990). Mark–recapture methods, estimates and assumptions; distinguish movement/encounters from realised genetic exchange.
 - Essential — Kenneth E. Filchak, Joseph B. Roethele and Jeffrey L. Feder (2000), *Natural selection and sympatric divergence in the apple maggot Rhagoletis pomonella*. [DOI](https://doi.org/10.1038/35037578). Phenology, experimental selection, genotype-by-environment results and fitness trade-off. Reconstruct the seasonal sequence alongside Feder 1994 and reuse Feder 2003 for historical alternatives.
 
+Inspected (full supplied main articles): schluter-2009-ecological, feder-1994-fidelity, filchak-2000-selection. Synthesis: work/topics/ecology.md. No further upload needed for 05–07 within this batch. Direct competition/frequency-dependence evidence for 10 remains assigned to lit-branch (Bolnick 2004 and models); no duplicate task. Supplementary data not inspected; avoid exact realised gene-flow claims.
+
 ## lit-barriers
 Upload: Janette W. Boughman (2001), Divergent sexual selection enhances reproductive isolation in sticklebacks; Brideau et al. (2006), Two Dobzhansky-Muller genes interact to cause hybrid lethality in Drosophila; Butlin & Smadja (2018), Coupling, Reinforcement, and Speciation.
 
