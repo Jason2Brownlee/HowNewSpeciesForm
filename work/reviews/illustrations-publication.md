@@ -1,0 +1,42 @@
+# End-to-end illustration and publication review
+
+Read the current 15 chapters in weight order, the bibliography and further reading. The previous proof applies to the original Hugo reading copy. This pass adds four original monochrome schematics rather than reopening the scientific argument. All four extend examples already present in the text; no new empirical claims or citations were introduced.
+
+## New figures
+
+- 5.2 — the same host-specific selection, with a common mating pool versus separate host mating. Makes the generational consequence of the two paragraphs visible. Idealised complete fidelity in the second case, not a measured result for Rhagoletis.
+- 6.2 — allopatric, parapatric and sympatric ranges at a chosen spatial scale. Separates present geography from historical process and reproductive isolation.
+- 8.2 — the three conditional half-losses from 100 opportunities to an expected 12.5 surviving outcomes. One shared scale; not a count of fractional animals.
+- 11.2 — trait paths converge and then diverge or remain at the centre, under the two competition assumptions already explained. Distinguishes resident trait history from the invasion-fitness plots in 11.1; schematic, not a simulation or a species tree.
+
+The original 18 figures remain unchanged. Chapter 2's table already does the work of comparing evidence; the pedigree, inheritance/recombination, reunion, mating association, chromosome routes, hybrid zones, radiation, opportunity and final histories already have useful drawings. No extra artwork merely to fill pages. Rendered new SVGs using CairoSVG at 432 px (4.5 inches at 96 dpi); inspected for text and line overlap, then checked links and numbering. This is not a typeset proof. Physical page breaks, font size and final reproduction require the publication proof.
+
+## Literature priorities
+
+Coyne & Orr (2004), the Grants, Schluter (2009), Dieckmann & Doebeli and the other cited research already provide a strong backbone. Do not enlarge the bibliography simply to name famous authors. The following candidates fill identifiable gaps. Publisher/catalogue records and article metadata/abstracts were checked, not full original texts in this pass.
+
+Missing specialist reading (verify starting sections from contents, then add concise annotations if useful; no whole-book upload needed):
+
+- Patrik Nosil (2012), *Ecological Speciation*, Oxford University Press. The definition, alternative mechanisms and predictions are a direct companion to 05–07. https://academic.oup.com/book/5499
+- Sergey Gavrilets (2004), *Fitness Landscapes and the Origin of Species*, Princeton University Press. The quantitative theory of speciation, not a second introductory biology book; useful after 08 and 11. https://press.princeton.edu/books/paperback/9780691119830/fitness-landscapes-and-the-origin-of-species ; author contents https://volweb2.utk.edu/~gavrila/book_toc
+- Dolph Schluter (2000), *The Ecology of Adaptive Radiation*, Oxford University Press. Chapters on ecological theory, species interactions and the ecological basis of speciation complement 10 and 13–14. https://academic.oup.com/book/53093
+- Catherine L. Peichel, Daniel I. Bolnick, Åke Brännström, Ulf Dieckmann and Rebecca J. Safran (eds., 2024), *Speciation*, Cold Spring Harbor Laboratory Press. Modern collection to complement Coyne & Orr, already identified in work/reading.md but omitted from further reading. Publisher record confirms all five editors (earlier scout note omitted Dieckmann). https://www.cshlpress.org/default.tpl?--eqskudatarq=1412&action=full&newtitle=Speciation&typ=ps ; overview DOI 10.1101/cshperspect.a041735.
+- Optional historical reading: Theodosius Dobzhansky (1937), *Genetics and the Origin of Species*, Columbia University Press (1982 reissue of first edition, https://cup.columbia.edu/book/genetics-and-the-origin-of-species/9780231054751/); Ernst Mayr (1942), *Systematics and the Origin of Species, from the Viewpoint of a Zoologist*, Columbia University Press (catalogue https://wellcomecollection.org/works/fuhxbnkr). They are historical foundations, not substitutes for modern evidence. Darwin's *On the Origin of Species* (1859) is another optional historical recommendation, not necessary to cite for modern empirical results.
+- Optional modern synthesis beyond animals, already identified in work/reading.md: Hernández-Hernández et al. (2021), *Speciation across the Tree of Life*, https://doi.org/10.1111/brv.12698. Consider adding to further reading rather than enlarging the book's scope.
+
+Four priority source checks for the main text in one batch:
+
+1. Mayr (1942), *Systematics and the Origin of Species*, relevant species concept and geographic speciation sections only. Chapter 02 names the biological species concept without its classic reference; 04/06 could briefly distinguish peripheral isolate (peripatric) speciation as a special allopatric setting if verified. Use a reliable later Mayr source or already-inspected geography review if the original is unavailable. No invented locators.
+2. H. J. Muller (1942), “Isolating mechanisms, evolution and temperature.” Original scan: https://www.ucl.ac.uk/taxome/lit/muller%201942%20new%20enh.pdf . Chapter 08 names Dobzhansky and Muller but cites only modern research for the mechanism. Check the original reasoning, optionally Dobzhansky's relevant isolating-mechanisms passage if accessible; don't imply identical historical formulations. Link the verified foundational source near the model.
+3. N. H. Barton and G. M. Hewitt (1985), “Analysis of Hybrid Zones.” https://doi.org/10.1146/annurev.es.16.110185.000553 . Chapter 12 explains the balance of exchange and selection but currently cites a specific toad study rather than the foundational synthesis. Check whether the classic theory sharpens the distinction between tension zones and habitat-associated boundaries; avoid diagnosing Stryi by analogy alone.
+4. Peter R. Grant and B. Rosemary Grant (2006), “Evolution of character displacement in Darwin's finches.” https://doi.org/10.1126/science.313.5784.156 . Chapter 13 uses a later paper for the 2004 selection contrast. The original study is especially worth citing for the competitor-associated shift; check the measured result and causal limits, not just the abstract.
+
+Optional if useful without another upload: Stankowski & Ravinet (2021), “Defining the speciation continuum” (https://doi.org/10.1111/evo.14215; open repository https://research-explorer.ista.ac.at/record/9383), for 02/15. Existing review notes already identify the danger of reading present-day population comparisons as a temporal series. No new task to revisit this unless a real error emerges.
+
+## Publication decisions and constraints
+
+Draft copyright page added at weight 92 to avoid interrupting the current Hugo chapter sequence or changing its templates. Its publication position is immediately after the title page, not after the bibliography. The year and rights holder are unresolved; the short AI disclosure intentionally does not claim exclusively human authorship or confer rights. Do not release with placeholders. Confirm the author name, rights/credit wording and any publisher/ISBN information during the front-matter task; a separate KDP platform AI declaration is not replaced by the printed disclaimer.
+
+Minimal publication order: title page; copyright; contents; preface (author notes required); parts I–IV and chapters 01–15; bibliography; further reading. Acknowledgements if supplied (can be in the preface). No mandatory dedication, foreword, glossary or index for this short monograph; add only on demonstrated reader need. Title/author metadata should drive generated pages. The cover is separate for paperback and EPUB; no fabricated imprint, author biography, ISBN, rights details or cover dimensions.
+
+Four sessions are sufficient: combined citation/reading review, front matter from author's notes, one reproducible publication build, then one proof/iteration. Keep Hugo as the canonical reading source. The existing round.py only packs Markdown/SVG and PLAN.md, not Python, LaTeX, YAML or CSS production files. The build task must explicitly deliver a separate production.zip for local installation and record the integration instructions in an ordinary update.zip; do not change the security allowlist silently. The proof task can use local rendered samples if Pandoc/TeX/epubcheck are absent. No claim of completed publication formats in this round.

@@ -23,6 +23,14 @@ The [bibliography]({{< relref "bibliography.md" >}}) records the evidence used i
 
 **Peter R. Grant and B. Rosemary Grant, *40 Years of Evolution: Darwin's Finches on Daphne Major Island* (Princeton, 2014; revised edition 2024).** A detailed account of the changing populations, with pedigrees, measurements and ecological context. In the 2014 edition, start with chapter 13 for the history of the immigrant and its descendants. The revised edition incorporates genomic work; the page references in this book are to the 2014 edition, not the revision. [Revised edition](https://press.princeton.edu/books/paperback/9780691263229/40-years-of-evolution).
 
+**Patrik Nosil, *Ecological Speciation* (Oxford University Press, 2012).** Start with the definition and predictions of ecological speciation, then compare the evidence for divergent selection and reproductive isolation. A companion to chapters 5–7. [Publisher](https://academic.oup.com/book/5499).
+
+**Sergey Gavrilets, *Fitness Landscapes and the Origin of Species* (Princeton University Press, 2004).** A mathematical treatment of divergence and reproductive isolation. Begin with fitness landscapes before exploring the models of speciation; particularly useful after chapters 8 and 11. [Publisher](https://press.princeton.edu/books/paperback/9780691119830/fitness-landscapes-and-the-origin-of-species).
+
+**Dolph Schluter, *The Ecology of Adaptive Radiation* (Oxford University Press, 2000).** Begin with the ecological theory of radiation, then follow the treatment of species interactions and ecological speciation. A deeper exploration of chapters 10 and 13–14. [Publisher](https://academic.oup.com/book/53093).
+
+**Catherine L. Peichel, Daniel I. Bolnick, Åke Brännström, Ulf Dieckmann and Rebecca J. Safran (eds.), *Speciation* (Cold Spring Harbor Laboratory Press, 2024).** A modern collection of specialist reviews. Start with the [overview](https://doi.org/10.1101/cshperspect.a041735), then select topics to complement Coyne and Orr.
+
 ## Follow the Questions Into the Literature {#reviews}
 
 **Dolph Schluter (2009), 'Evidence for ecological speciation and its alternative'.** Read the opening distinction between adaptation to contrasting environments and different genetic changes under similar selection. Then compare the evidence used to distinguish these histories. [Science](https://doi.org/10.1126/science.1160006).

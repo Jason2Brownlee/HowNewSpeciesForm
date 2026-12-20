@@ -60,6 +60,10 @@ A population at zero still supports 100 individuals. A mutant at +0.2 could stil
 
 What matters is the relationship between the two curves. In this model, branching is possible when competition falls away more rapidly with trait difference than carrying capacity falls away from its peak. A little difference then buys more relief from competition than it costs in lost feeding opportunity. If competition remains strong across a broad range of traits, the difference buys too little.
 
+The invasion curves in Figure 11.1 ask which newcomers can increase. [Figure 11.2](#fig-11-02) asks a different question: how might the established feeding traits change over many generations if successful nearby variants spread? The same initial movement towards the middle could be followed by either divergence or persistence at the middle.
+
+{{< diagram id="11-02" number="11.2" file="11-02-trait-histories.svg" alt="Two schematic plots show a feeding trait approaching zero over successive generations. With narrow competition it then divides into two diverging trait paths. With broad competition it remains near zero." caption="Alternative qualitative histories of established traits under the competition assumptions in Figure 11.1. The vertical axis is feeding trait, not abundance or invasion fitness; zero denotes medium-prey preference. Lines represent trait paths, not individual animals, genetic lineages or species. The timing, separation and endpoints are illustrative, not a simulation." >}}
+
 ## What If They Mate? {#mating}
 
 Our imaginary animals have so far enjoyed a great convenience: each can pass on its feeding strategy intact to its offspring. Consider a sexual animal instead, whose feeding trait depends on several genes inherited from both parents.

@@ -40,6 +40,10 @@ Among larvae in the earlier fruit, inherited variants that improve survival thro
 
 Now change an assumption. Suppose adults tend to return to the kind of fruit in which they developed, and that they mate there. A survivor from an apple is now more likely to breed with another survivor from an apple. Their offspring are more likely to develop in apples, where the variants that helped their parents survive may again be useful. The same process occurs among hawthorn flies. Differences in survival are carried forward through differences in who breeds with whom.
 
+Compare the two mating arrangements in [Figure 5.2](#fig-05-02). Selection can sort survivors on each host in both cases. Only in the second does the place of mating help keep the two histories of selection separate.
+
+{{< diagram id="05-02" number="5.2" file="05-02-host-inheritance.svg" alt="Two alternative life cycles. In the first, apple and hawthorn survivors mate in a shared pool and their offspring develop on both hosts. In the second, each host group mates separately and its offspring return to that host." caption="Two idealised mating arrangements under the same host-specific selection. Arrows trace the contribution of survivors to mating and offspring, not individual genes or measured fly movements. The second panel simplifies host fidelity as complete; real flies can cross between hosts." >}}
+
 There is a second route by which adaptation can reduce exchange. Suppose a fly from the apple group mates with a hawthorn fly and their offspring develop on hawthorn. If those offspring inherit variants poorly suited to the hawthorn season, fewer may survive to reproduce. The mating has occurred, but the transfer of genetic material into subsequent generations may be reduced. Other inherited variants might cross quite readily.
 
 Neither route requires the flies to be unable to produce fertile offspring together. Change the environment or the place where mating occurs, and the barrier may weaken. Nor does the trade-off guarantee that both groups persist: one may disappear if its host becomes scarce, or repeated mating between groups may erase their differences.

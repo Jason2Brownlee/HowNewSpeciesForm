@@ -1,0 +1,3 @@
+# Publication reference review
+
+Added Mayr’s classic definition (02), clarified peripatric geography (04), cited the existing geography review (06), added Barton and Hewitt’s tension-zone distinction (12), and the original Grant and Grant study (13). Corrected the mistaken DOI in the candidate list: the supplied Pennisi PDF is a news report. Added all four specialist books using the previously verified publisher records; annotations identify topics rather than unverified chapter numbers. Muller’s original was inaccessible; retained the supported explanation in 08 without adding an unchecked historical citation. No repeat request or further research task needed. No render performed.

@@ -26,7 +26,11 @@ The natural releases combined the effects of timing, starting location and host 
 
 ## Where Is the Boundary? {#geography}
 
-Biologists call populations *sympatric* when their geographic ranges overlap, at the scale being considered. The apple and hawthorn flies at Grant are sympatric in this sense. If instead the apple trees occupied one valley and the hawthorns the next, with the flies encountering one another mainly where the two habitats met, their distributions would be *parapatric*. If contact were prevented altogether by geographic separation, they would be allopatric, as in [Chapter 4]({{< relref "04-separation.md" >}}).
+Biologists call populations *sympatric* when their geographic ranges overlap, at the scale being considered. The apple and hawthorn flies at Grant are sympatric in this sense. If instead the apple trees occupied one valley and the hawthorns the next, with the flies encountering one another mainly where the two habitats met, their distributions would be *parapatric*. If contact were prevented altogether by geographic separation, they would be allopatric, as in [Chapter 4]({{< relref "04-separation.md" >}}). [Fitzpatrick, Fordyce and Gavrilets (2009)]({{< relref "bibliography.md#fitzpatrick-2009-geography" >}}).
+
+The three maps in [Figure 6.2](#fig-06-02) show the spatial distinction at a glance.
+
+{{< diagram id="06-02" number="6.2" file="06-02-geographic-modes.svg" alt="Three schematic maps compare separate ranges, neighbouring ranges with a narrow contact region, and broadly overlapping ranges. Solid circles and open triangles distinguish populations." caption="Geographic relationships between two populations. Outlines indicate illustrative ranges at a chosen scale. Neither range overlap nor the arrangement of individuals measures mating or successful gene exchange. The maps do not establish how the populations diverged." >}}
 
 These terms describe geography, not the amount of genetic exchange. Even within a single orchard, the map of the places where larvae feed is different from the map of the places and times at which adults meet. And a map drawn today cannot tell us how the populations came to be there.
 

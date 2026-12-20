@@ -1,0 +1,2 @@
+# Grant and Grant (2006) · Evolution of character displacement in Darwin’s finches
+Science 313, 224–226. DOI 10.1126/science.1128374. Original text located in preceding review; pp. 224–226, fig. 2: selection favoured smaller bills in medium ground finches during competition with large ground finches. Observational causal inference. Supplied Pennisi news report is not the primary paper; its DOI ends in 313.5784.156.

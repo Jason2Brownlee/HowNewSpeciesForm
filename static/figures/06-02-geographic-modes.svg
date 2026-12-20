@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320" width="720" height="320">
+  <title>Geographic ranges in allopatry, parapatry and sympatry</title>
+  <defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L7 4L0 8" fill="none" stroke="#202020" stroke-width="1.5"/></marker></defs>
+  <rect width="720" height="320" fill="white"/>
+  <g font-family="Arial, sans-serif" font-size="22" fill="#202020" stroke="none">
+<text x="120" y="32" font-size="25" text-anchor="middle" font-weight="bold">Allopatry</text>
+<text x="360" y="32" font-size="25" text-anchor="middle" font-weight="bold">Parapatry</text>
+<text x="600" y="32" font-size="25" text-anchor="middle" font-weight="bold">Sympatry</text>
+<rect x="14" y="54" width="212" height="146" rx="6" fill="white" stroke="#202020" stroke-width="2"/>
+<rect x="254" y="54" width="212" height="146" rx="6" fill="white" stroke="#202020" stroke-width="2"/>
+<rect x="494" y="54" width="212" height="146" rx="6" fill="white" stroke="#202020" stroke-width="2"/>
+<ellipse cx="67" cy="126" rx="40" ry="56" fill="#ededed" stroke="#202020" stroke-width="2.7"/>
+<ellipse cx="173" cy="126" rx="40" ry="56" fill="none" stroke="#202020" stroke-width="2.7" stroke-dasharray="8 5"/>
+<path d="M120 59L120 195" fill="none" stroke="#202020" stroke-width="2.7" stroke-dasharray="7 6"/>
+<circle cx="59" cy="113" r="9" fill="#202020"/>
+<circle cx="78" cy="142" r="9" fill="#202020"/>
+<path d="M164 103L174 123H154Z" fill="white" stroke="#202020" stroke-width="2.5"/>
+<path d="M184 132L194 152H174Z" fill="white" stroke="#202020" stroke-width="2.5"/>
+<ellipse cx="311" cy="126" rx="54" ry="56" fill="#ededed" stroke="#202020" stroke-width="2.7"/>
+<ellipse cx="409" cy="126" rx="54" ry="56" fill="none" stroke="#202020" stroke-width="2.7" stroke-dasharray="8 5"/>
+<circle cx="285" cy="111" r="9" fill="#202020"/>
+<circle cx="337" cy="145" r="9" fill="#202020"/>
+<path d="M391 98L401 118H381Z" fill="white" stroke="#202020" stroke-width="2.5"/>
+<path d="M435 136L445 156H425Z" fill="white" stroke="#202020" stroke-width="2.5"/>
+<ellipse cx="587" cy="126" rx="78" ry="56" fill="#ededed" stroke="#202020" stroke-width="2.7"/>
+<ellipse cx="613" cy="126" rx="78" ry="56" fill="none" stroke="#202020" stroke-width="2.7" stroke-dasharray="8 5"/>
+<circle cx="545" cy="110" r="9" fill="#202020"/>
+<circle cx="608" cy="145" r="9" fill="#202020"/>
+<path d="M604 92L614 112H594Z" fill="white" stroke="#202020" stroke-width="2.5"/>
+<path d="M653 130L663 150H643Z" fill="white" stroke="#202020" stroke-width="2.5"/>
+<text x="120" y="228" font-size="22" text-anchor="middle">Separate</text>
+<text x="120" y="254" font-size="22" text-anchor="middle">ranges</text>
+<text x="360" y="228" font-size="22" text-anchor="middle">Neighbouring</text>
+<text x="360" y="254" font-size="22" text-anchor="middle">ranges</text>
+<text x="600" y="228" font-size="22" text-anchor="middle">Overlapping</text>
+<text x="600" y="254" font-size="22" text-anchor="middle">ranges</text>
+<circle cx="166" cy="294" r="9" fill="#202020"/>
+<text x="184" y="301" font-size="22" text-anchor="start">Population A</text>
+<path d="M408 284L418 304H398Z" fill="white" stroke="#202020" stroke-width="2.5"/>
+<text x="426" y="301" font-size="22" text-anchor="start">Population B</text>
+  </g>
+</svg>

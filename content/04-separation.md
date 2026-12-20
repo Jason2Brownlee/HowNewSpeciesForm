@@ -6,7 +6,7 @@ part = "II"
 
 A bird hops along a branch, turning over leaves in search of insects. Beyond the trees lies another woodland, within flying distance. In the previous chapter, birds crossing that gap carried genes from one woodland to the other. Now imagine that rising seas flood the intervening country, leaving the woodlands on separate islands. For these particular birds, the new crossing is too far.
 
-On the day of the separation, nothing need change about the birds themselves. A female on one island might still readily accept a male from the other, if only he could reach her. The birds have become geographically isolated, a condition biologists call *allopatry*. Have we set speciation in motion?
+On the day of the separation, nothing need change about the birds themselves. A female on one island might still readily accept a male from the other, if only he could reach her. The birds have become geographically isolated, a condition biologists call *allopatry*. If a small group instead establishes an isolated population at the edge of the ancestral range, the geographical setting is called *peripatric*. It is a special case of allopatry, not a separate mechanism of reproductive isolation. Small founding groups may carry only a fraction of the original variation. Have we set speciation in motion?
 
 Let us replay this imaginary event several times, changing the circumstances of the separation. In each replay, assume that the crossing prevents all gene flow until the land reconnects.
 

@@ -3,6 +3,10 @@ title = "Bibliography"
 weight = 90
 +++
 
+## Barton and Hewitt (1985) {#barton-1985-zones}
+
+N. H. Barton and G. M. Hewitt. 1985. “Analysis of Hybrid Zones.” *Annual Review of Ecology and Systematics* 16, 113–148. [DOI](https://doi.org/10.1146/annurev.es.16.110185.000553)
+
 ## Bolnick (2004) {#bolnick-2004-competition}
 
 Daniel I. Bolnick. 2004. “Can intraspecific competition drive disruptive selection? An experimental test in natural populations of sticklebacks.” *Evolution* 58, 608–618. [DOI](https://doi.org/10.1111/j.0014-3820.2004.tb01683.x)
@@ -63,6 +67,10 @@ K. E. Filchak, J. B. Roethele and J. L. Feder. 2000. “Natural selection and sy
 
 B. M. Fitzpatrick, J. A. Fordyce and S. Gavrilets. 2009. “Pattern, process and geographic modes of speciation.” *Journal of Evolutionary Biology* 22, 2342–2347. [DOI](https://doi.org/10.1111/j.1420-9101.2009.01833.x)
 
+## Grant and Grant (2006) {#grant-2006-displacement}
+
+Peter R. Grant and B. Rosemary Grant. 2006. “Evolution of character displacement in Darwin’s finches.” *Science* 313, 224–226. [DOI](https://doi.org/10.1126/science.1128374)
+
 ## Grant and Grant (2009) {#grant-2009-contact}
 
 Peter R. Grant and B. Rosemary Grant. 2009. “The secondary contact phase of allopatric speciation in Darwin’s finches.” *Proceedings of the National Academy of Sciences* 106, 20141–20148. [DOI](https://doi.org/10.1073/pnas.0911761106)
@@ -98,6 +106,10 @@ Stilianos Louca and Matthew W. Pennell. 2020. “Extant timetrees are consistent
 ## Matute (2010) {#matute-2010-gametic}
 
 Daniel R. Matute. 2010. “Reinforcement of Gametic Isolation in Drosophila.” *PLOS Biology* 8, e1000341. [DOI](https://doi.org/10.1371/journal.pbio.1000341)
+
+## Mayr (1942) {#mayr-1942-systematics}
+
+Ernst Mayr. 1942. *Systematics and the Origin of Species, from the Viewpoint of a Zoologist*. Columbia University Press.
 
 ## Moen and Morlon (2014) {#moen-2014-slowdown}
 

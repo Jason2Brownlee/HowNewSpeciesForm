@@ -40,7 +40,7 @@ A polar bear and a brown bear make a striking test of the idea that animals belo
 
 The existence of such offspring tells us that a particular barrier is incomplete. It does not tell us how often the two kinds of bear encounter one another, how often they breed when they do meet, or how many descendants of those matings contribute genes to later generations of either population.
 
-This distinction is important in the biological species concept, which emphasises reproductive isolation between populations. Isolation can arise long before fertilisation: animals may live in different habitats or fail to recognise one another as mates. It can also arise afterwards, if offspring fail to survive or are unable to reproduce. Several partial barriers can operate together. [Clark, Choi and Douglas (2018, §18.2)]({{< relref "bibliography.md#clark-2018-biology" >}}).
+This distinction is important in the biological species concept, which emphasises reproductive isolation between populations. Mayr’s classic formulation includes populations that could interbreed if brought into contact. [Mayr (1942, p. 120)]({{< relref "bibliography.md#mayr-1942-systematics" >}}). Isolation can arise long before fertilisation: animals may live in different habitats or fail to recognise one another as mates. It can also arise afterwards, if offspring fail to survive or are unable to reproduce. Several partial barriers can operate together. [Clark, Choi and Douglas (2018, §18.2)]({{< relref "bibliography.md#clark-2018-biology" >}}).
 
 A fertile hybrid is evidence of reproductive compatibility, but the existence of a connection and its strength are two different things.
 
