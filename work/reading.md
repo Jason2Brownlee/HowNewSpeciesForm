@@ -75,11 +75,13 @@ Upload: Schumer, Rosenthal & Andolfatto (2014), How common is homoploid hybrid s
 Inspected: schumer-2014-homoploid; hill-2018-finch-critique; tate-2009-polyploids; symonds-2010-dynamics. See topics/hybrids.md. No essential outstanding upload for this batch; optional primary Heliconius studies only if a quantified mating comparison is later needed.
 
 ## lit-branch
-Upload: Dieckmann & Doebeli (2005), Adaptive dynamics as a mathematical tool for studying the ecology of speciation processes; Dieckmann & Doebeli (1999), On the origin of species by sympatric speciation; Bolnick (2004), Can intraspecific competition drive disruptive selection?
+Upload: None (all three supplied publications inspected).
 
-- Essential — Ulf Dieckmann and Michael Doebeli (2005), *Adaptive dynamics as a mathematical tool for studying the ecology of speciation processes*. [DOI](https://doi.org/10.1111/j.1420-9101.2005.00912.x). Invasion fitness, convergence, evolutionary stability and branching; locate assumptions and diagrams rather than reproduce mathematical machinery.
+- Essential — Michael Doebeli and Ulf Dieckmann (2005), *Adaptive dynamics as a mathematical tool for studying the ecology of speciation processes*. [DOI](https://doi.org/10.1111/j.1420-9101.2005.00912.x). Commentary on convergence, branching and contested assumptions in sexual models; for the explicit invasion equation use the 1999 model.
 - Essential — Ulf Dieckmann and Michael Doebeli (1999), *On the origin of species by sympatric speciation*. [DOI](https://doi.org/10.1038/22521); [author-hosted PDF](https://user.iiasa.ac.at/~dieckman/reprints/DieckmannDoebeli1999.pdf). Fig. 1, asexual and sexual models, competition/resource widths and assortative mating. Change relative widths or mating assumptions to test failure of branching; check axes and inheritance.
 - Essential — Daniel I. Bolnick (2004), *Can intraspecific competition drive disruptive selection? An experimental test in natural populations of sticklebacks*. [DOI](https://doi.org/10.1111/j.0014-3820.2004.tb01683.x). Density manipulation, measures of selection and limitations. Evidence for a component of the model, not proof of speciation.
+
+Inspected: dieckmann-1999-branching and doebeli-2005-adaptive (supplied IIASA reports, journal metadata checked), bolnick-2004-competition (supplied full journal article). See work/topics/branching.md for worked examples and diagram sketches. No essential outstanding upload; direct frequency manipulation or multigeneration evidence optional if a later task needs it (Friesen et al. 2004, cited in the 2005 commentary, not inspected).
 
 ## lit-radiation
 Upload: Losos et al. (1998), Contingency and determinism in replicated adaptive radiations of island lizards; Wellborn & Langerhans (2015), Ecological opportunity and the adaptive diversification of lineages; Rabosky (2009), Ecological limits and diversification rate. Reuse Taylor et al. (2006) from lit-space.

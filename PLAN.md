@@ -148,7 +148,7 @@ Review 04–09. Test whether the geography has been mistaken for a cause, or ada
 
 ## Part III · The Dynamics of Diversification
 
-### [ ] lit-branch · Lit · High · Frequency dependence and branching
+### [x] lit-branch · Lit · High · Frequency dependence and branching
 
 Extra: Selected adaptive dynamics introduction and original branching model, with a relevant empirical test if available.
 
