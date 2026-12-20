@@ -190,7 +190,7 @@ Extra: None.
 
 13-radiation. Zoom out from one split to a branching lineage. Use finches and one contrasting radiation. Pair a tree with an ecological comparison. Explain what evidence connects relatedness, diversification and adaptation, and what a tree alone leaves unresolved.
 
-### [ ] ch14 · Chapter · Medium · Where Do New Opportunities Come From?
+### [x] ch14 · Chapter · Medium · Where Do New Opportunities Come From?
 
 Extra: None.
 

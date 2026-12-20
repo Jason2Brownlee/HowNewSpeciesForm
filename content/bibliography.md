@@ -11,6 +11,10 @@ Daniel I. Bolnick. 2004. “Can intraspecific competition drive disruptive selec
 
 Janette W. Boughman. 2001. “Divergent sexual selection enhances reproductive isolation in sticklebacks.” *Nature* 411, 944–948. [DOI](https://doi.org/10.1038/35082064)
 
+## Boyce et al. (2009) {#boyce-2009-veins}
+
+C. K. Boyce, T. J. Brodribb, T. S. Feild and M. A. Zwieniecki. 2009. “Angiosperm leaf vein evolution was physiologically and environmentally transformative.” *Proceedings of the Royal Society B* 276, 1771–1776. [DOI](https://doi.org/10.1098/rspb.2008.1919)
+
 ## Brideau et al. (2006) {#brideau-2006-incompatibility}
 
 Nicholas J. Brideau, Heather A. Flores, Jun Wang, Shamoni Maheshwari, Xu Wang and Daniel A. Barbash. 2006. “Two Dobzhansky-Muller genes interact to cause hybrid lethality in Drosophila.” *Science* 314, 1292–1295. [DOI](https://doi.org/10.1126/science.1133953)
@@ -63,6 +67,10 @@ Peter R. Grant and B. Rosemary Grant. 2009. “The secondary contact phase of al
 
 Peter R. Grant and B. Rosemary Grant. 2014. *40 Years of Evolution: Darwin’s Finches on Daphne Major Island*. Princeton University Press. ISBN 9780691160467.
 
+## Harmon and Harrison (2015) {#harmon-2015-unbounded}
+
+L. J. Harmon and S. Harrison. 2015. “Species diversity is dynamic and unbounded at local and continental scales.” *American Naturalist* 185, 584–593. [DOI](https://doi.org/10.1086/680859)
+
 ## Hill and Zink (2018) {#hill-2018-hybrid}
 
 Geoffrey E. Hill and Robert M. Zink. 2018. “Hybrid speciation in birds, with special reference to Darwin’s finches.” *Journal of Avian Biology*, e01879. [DOI](https://doi.org/10.1111/jav.01879)
@@ -79,6 +87,14 @@ Jonathan B. Losos, Todd R. Jackman, Allan Larson, Kevin de Queiroz and Lourdes R
 
 Daniel R. Matute. 2010. “Reinforcement of Gametic Isolation in Drosophila.” *PLOS Biology* 8, e1000341. [DOI](https://doi.org/10.1371/journal.pbio.1000341)
 
+## Moen and Morlon (2014) {#moen-2014-slowdown}
+
+D. Moen and H. Morlon. 2014. “Why does diversification slow down?” *Trends in Ecology & Evolution*. [DOI](https://doi.org/10.1016/j.tree.2014.01.010)
+
+## Rabosky and Hurlbert (2015) {#rabosky-2015-limits}
+
+D. L. Rabosky and A. H. Hurlbert. 2015. “Species richness at continental scales is dominated by ecological limits.” *American Naturalist* 185, 572–583. [DOI](https://doi.org/10.1086/680850)
+
 ## Schumer, Rosenthal and Andolfatto (2014) {#schumer-2014-homoploid}
 
 Molly Schumer, Gil G. Rosenthal and Peter Andolfatto. 2014. “How common is homoploid hybrid speciation?” *Evolution* 68, 1553–1560. [DOI](https://doi.org/10.1111/evo.12399)
@@ -94,6 +110,10 @@ Jennifer A. Tate, V. Vaughan Symonds, Andrew N. Doust, Richard J. A. Buggs, Evge
 ## Taylor et al. (2006) {#taylor-2006-enos}
 
 E. B. Taylor, J. W. Boughman, M. Groenenboom, M. Sniatynski, D. Schluter and J. L. Gow. 2006. “Speciation in reverse: morphological and genetic evidence of the collapse of a three-spined stickleback (Gasterosteus aculeatus) species pair.” *Molecular Ecology* 15, 343–355. [DOI](https://doi.org/10.1111/j.1365-294X.2005.02794.x)
+
+## Wellborn and Langerhans (2015) {#wellborn-2015-opportunity}
+
+G. A. Wellborn and R. B. Langerhans. 2015. “Ecological opportunity and the adaptive diversification of lineages.” *Ecology and Evolution* 5, 176–195. [DOI](https://doi.org/10.1002/ece3.1347)
 
 ## Yanchukov et al. (2006) {#yanchukov-2006-bombina}
 

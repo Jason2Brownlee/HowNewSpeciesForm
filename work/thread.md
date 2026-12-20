@@ -27,3 +27,5 @@ One short entry per chapter. Keep the distinction, figure and handoff that later
 12 — Temporal shape and genetic evidence support Enos fusion without establishing its cause (Fig. 12.1); a persistent toad boundary (Fig. 12.2) and experimental reinforcement distinguish continued exchange from strengthening barriers. Handoff: diversification across a whole lineage.
 
 13 — Repeated ecological forms need not share exclusive ancestry (Fig. 13.1); anole morphology and DNA comparisons support convergence, while finch observations distinguish individual mechanisms from radiation history. Handoff: whether opportunities are finite or generated.
+
+14 — Opportunity can diminish through ecological feedback or change through innovation; measured leaf vein density and conductance (Fig. 14.1) distinguish physiology from proposed forest feedback. Identical reconstructed trees hide different histories (Fig. 14.2); limits remain open. Handoff: combine persistence, divergence, exchange and changing opportunities.
