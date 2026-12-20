@@ -97,3 +97,5 @@ Inspected: losos-1998-anoles, wellborn-2015-opportunity, rabosky-2015-limits, ha
 Upload: Boyce et al. (2009), Angiosperm leaf vein evolution was physiologically and environmentally transformative.
 
 Check vein density, hydraulic/photosynthetic implications, fossil chronology, and whether the study measures downstream diversification or only proposes it. If inaccessible, use the existing review's bounded example or find an open primary substitute.
+
+Inspected: boyce-2009-veins (full supplied main paper, figs. 1–2; supplements not inspected). See work/topics/radiation.md. No further required upload for the bounded physiological example; precise dating of the angiosperm increase and causal downstream diversification are outside the supported claim. Optional earlier carbon-assimilation study: Brodribb, Feild & Jordan (2007), *Leaf maximum photosynthetic rate and venation are linked by hydraulics*, doi:10.1104/pp.107.101352, if a later task needs direct carbon-assimilation measurements.

@@ -160,7 +160,7 @@ Extra: Selected Enos Lake study, radiation synthesis and comparative case. Reuse
 
 Prepare work/topics/radiation.md for 12–15. Establish the time series for a collapse, evidence for shared ancestry and ecological diversification in a radiation, and a contrast bearing on limits. Distinguish evidence about tempo from evidence about cause. Flag any need for a separate innovation or niche construction paper.
 
-### [ ] lit-innovation · Lit · Medium · An innovation changes the resource economy
+### [x] lit-innovation · Lit · Medium · An innovation changes the resource economy
 
 Extra: Boyce et al. (2009), Angiosperm leaf vein evolution was physiologically and environmentally transformative.
 
