@@ -29,3 +29,5 @@ One short entry per chapter. Keep the distinction, figure and handoff that later
 13 — Repeated ecological forms need not share exclusive ancestry (Fig. 13.1); anole morphology and DNA comparisons support convergence, while finch observations distinguish individual mechanisms from radiation history. Handoff: whether opportunities are finite or generated.
 
 14 — Opportunity can diminish through ecological feedback or change through innovation; measured leaf vein density and conductance (Fig. 14.1) distinguish physiology from proposed forest feedback. Identical reconstructed trees hide different histories (Fig. 14.2); limits remain open. Handoff: combine persistence, divergence, exchange and changing opportunities.
+
+15 — Four questions connect origins, coexistence, reproduction and changing conditions; alternative histories (Fig. 15.1) include loss, coexistence without speciation, persistent separation, fusion and further branching. Daphne, Enos and anoles link pedigrees to radiation without implying an inevitable sequence.

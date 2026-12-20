@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="590" viewBox="0 0 720 590">
+<title>Alternative histories of population divergence</title>
+<rect width="720" height="590" fill="white"/>
+<g font-family="Arial, sans-serif" font-size="23" fill="#202020">
+<text x="30" y="32">Emerging differences</text><text x="475" y="32">Possible outcome</text>
+<text x="475" y="112">One form lost</text>
+<text x="475" y="207">Coexistence</text><text x="475" y="234">without speciation</text>
+<text x="475" y="318">Separate lineages</text>
+<text x="475" y="423">Fusion</text>
+<text x="475" y="524">Further branching</text>
+<text x="30" y="576">Time (schematic)</text>
+</g>
+<g fill="none" stroke="#202020" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M35 105H100L150 85H450M100 105L150 125H275"/>
+<path d="M275 116v18"/>
+<path d="M35 210H100L150 190H450M100 210L150 230H450"/>
+<path d="M35 315H100L150 295H450M100 315L150 335H450"/>
+<path d="M35 420H100L150 400H300L350 420H450M100 420L150 440H300L350 420"/>
+<path d="M35 520H100L150 500H285L325 480H450M285 500L325 515H450M100 520L150 540H450"/>
+<path d="M225 568H450l-12 -7m12 7l-12 7"/>
+</g>
+<g stroke="#202020" stroke-width="2.5" stroke-dasharray="3 6" fill="none">
+<path d="M175 85V125M215 85V125M175 190V230M225 190V230M275 190V230M325 190V230M375 190V230M425 190V230M175 295V335M175 400V440M175 500V540"/>
+</g>
+</svg>

@@ -204,7 +204,7 @@ Review 10–14. Challenge the leap from invasion to coexistence to speciation. C
 
 ## Part IV · Bringing It Together
 
-### [ ] ch15 · Chapter · Medium · How New Species Form
+### [x] ch15 · Chapter · Medium · How New Species Form
 
 Extra: None. Optional end-to-end reader notes.
 
