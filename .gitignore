@@ -1,0 +1,10 @@
+*.zip
+*.pdf
+.DS_Store
+/public/
+/resources/
+.hugo_build.lock
+/NEXT.md
+/.base.json
+/followups.md
+__pycache__/

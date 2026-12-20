@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 246" width="720" height="246">
+  <title>Illustrative sequence of two samples</title>
+  <rect width="720" height="246" fill="white"/>
+  <g fill="#202020" font-family="Arial, sans-serif" font-size="23" text-anchor="middle">
+    <text x="162" y="38">Before</text>
+    <text x="558" y="38">After</text>
+    <text x="360" y="226" font-size="20">Schematic · each symbol represents one individual</text>
+  </g>
+  <g fill="#ededed" stroke="#202020" stroke-width="3">
+    <ellipse cx="162" cy="121" rx="133" ry="61"/>
+    <ellipse cx="558" cy="121" rx="133" ry="61"/>
+    <path d="M313 121H405M393 111L405 121 393 131" fill="none"/>
+    <path d="M207 128l13 -23 13 23Z M542 143l13 -23 13 23Z M596 121l13 -23 13 23Z" fill="white"/>
+  </g>
+  <g fill="#202020">
+    <circle cx="100" cy="120" r="11"/><circle cx="156" cy="100" r="11"/>
+    <circle cx="163" cy="145" r="11"/><circle cx="495" cy="120" r="11"/>
+    <circle cx="552" cy="93" r="11"/>
+  </g>
+</svg>

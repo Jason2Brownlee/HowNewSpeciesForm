@@ -1,0 +1,4 @@
+<figure id="fig-{{ .Get "id" }}">
+  <img src="{{ (printf "figures/%s" (.Get "file")) | relURL }}" alt="{{ .Get "alt" }}">
+  <figcaption><strong>Figure {{ .Get "number" }}.</strong> {{ .Get "caption" }}</figcaption>
+</figure>

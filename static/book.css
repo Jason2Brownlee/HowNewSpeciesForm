@@ -1,0 +1,24 @@
+:root{color:#202721;background:#fffefb;font:1.2rem/1.62 Georgia,serif}
+body{max-width:35rem;margin:auto;padding:1.8rem 6vw 5rem}
+header,nav,.entry,figcaption,.label,table{font: .83rem/1.5 system-ui,sans-serif}
+header,.label{letter-spacing:.09em;text-transform:uppercase;font-size:.68rem}
+header{border-bottom:1px solid #b8c5be;margin-bottom:2rem;padding-bottom:.7rem}
+a,.label{color:#205a50;text-underline-offset:.2em}
+header a,.entry{text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3{line-height:1.15;letter-spacing:-.025em;text-wrap:balance}
+h1{font-size:clamp(2rem,6vw,2.8rem);margin:.3em 0 .6em}
+h2{margin:1.8em 0 .55em;font-size:1.4rem}
+h3{font-size:1.1rem}
+.lead{font-size:1.25rem;font-style:italic}
+.entry{display:block;border-bottom:1px solid #dae1dc;padding:.42rem 0}
+.entry span{display:inline-block;color:#68766e;width:2rem;font-variant-numeric:tabular-nums}
+nav{margin-top:3rem;border-top:1px solid #b8c5be;padding-top:1rem;display:flex;justify-content:space-between;gap:1rem}
+figure{margin:1.8em 0;break-inside:avoid}
+img{display:block;width:100%;height:auto}
+figcaption{margin-top:.55rem;color:#424b46}
+blockquote{border-left:3px solid #82958a;margin:1rem 0;padding-left:1rem;font-style:italic}
+table{border-collapse:collapse;display:block;overflow:auto}
+th,td{border-bottom:1px solid #bdc9c1;padding:.4rem;text-align:left}
+main{overflow-wrap:anywhere}
+@media print{header,nav{display:none}body{padding:0}a{color:inherit}h2,h3{break-after:avoid}}

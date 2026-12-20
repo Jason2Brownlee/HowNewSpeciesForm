@@ -1,0 +1,32 @@
++++
+title = "Bibliography"
+weight = 90
++++
+
+## Cahill et al. (2013) {#cahill-2013-bears}
+
+James A. Cahill et al. 2013. “Genomic Evidence for Island Population Conversion Resolves Conflicting Theories of Polar Bear Evolution.” *PLOS Genetics* 9, e1003345. [DOI](https://doi.org/10.1371/journal.pgen.1003345)
+
+## Clark, Choi and Douglas (2018) {#clark-2018-biology}
+
+Mary Ann Clark, Jung Choi and Matthew Douglas. 2018. *Biology 2e*. OpenStax, Rice University. [Publisher](https://openstax.org/details/books/biology-2e)
+
+## De Queiroz (2007) {#de-queiroz-2007-species}
+
+Kevin de Queiroz. 2007. “Species Concepts and Species Delimitation.” *Systematic Biology* 56, 879–886. [DOI](https://doi.org/10.1080/10635150701701083)
+
+## Grant and Grant (2009) {#grant-2009-contact}
+
+Peter R. Grant and B. Rosemary Grant. 2009. “The secondary contact phase of allopatric speciation in Darwin’s finches.” *Proceedings of the National Academy of Sciences* 106, 20141–20148. [DOI](https://doi.org/10.1073/pnas.0911761106)
+
+## Grant and Grant (2014) {#grant-2014-forty}
+
+Peter R. Grant and B. Rosemary Grant. 2014. *40 Years of Evolution: Darwin’s Finches on Daphne Major Island*. Princeton University Press. ISBN 9780691160467.
+
+## Hill and Zink (2018) {#hill-2018-hybrid}
+
+Geoffrey E. Hill and Robert M. Zink. 2018. “Hybrid speciation in birds, with special reference to Darwin’s finches.” *Journal of Avian Biology*, e01879. [DOI](https://doi.org/10.1111/jav.01879)
+
+## Lamichhaney et al. (2018) {#lamichhaney-2018-hybrid}
+
+Sangeet Lamichhaney, Fan Han, Matthew T. Webster, Leif Andersson, B. Rosemary Grant and Peter R. Grant. 2018. “Rapid hybrid speciation in Darwin’s finches.” *Science* 359, 224–228. [DOI](https://doi.org/10.1126/science.aao4593)

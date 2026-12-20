@@ -1,0 +1,9 @@
+{{ define "main" }}
+{{ if .Params.part }}<div class="label">Part {{ .Params.part }} · Chapter {{ .Weight }}</div>{{ end }}
+<h1>{{ .Title }}</h1>
+{{ .Content }}
+<nav>
+{{ with .Next }}<a href="{{ .RelPermalink }}">← {{ .Title }}</a>{{ end }}
+{{ with .Prev }}<a href="{{ .RelPermalink }}">{{ .Title }} →</a>{{ end }}
+</nav>
+{{ end }}

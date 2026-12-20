@@ -1,0 +1,11 @@
+{{ define "main" }}
+<h1>{{ .Title }}</h1>
+<div class="lead">{{ .Content }}</div>
+{{ $parts := dict "I" "The Puzzle of Species" "II" "How Populations Split" "III" "The Dynamics of Diversification" "IV" "Bringing It Together" "end" "Reading and Sources" }}
+{{ $last := "" }}
+{{ range site.RegularPages.ByWeight }}
+  {{ $p := .Params.part | default "end" }}
+  {{ if ne $last $p }}<h2>{{ if ne $p "end" }}{{ $p }} · {{ end }}{{ index $parts $p }}</h2>{{ $last = $p }}{{ end }}
+  <a class="entry" href="{{ .RelPermalink }}">{{ if .Params.part }}<span>{{ printf "%02d" .Weight }}</span>{{ end }}{{ .Title }}</a>
+{{ end }}
+{{ end }}

@@ -1,0 +1,6 @@
+baseURL = 'https://example.org/'
+languageCode = 'en-AU'
+title = 'How New Species Form'
+disableKinds = ['taxonomy', 'term', 'RSS', 'sitemap']
+[markup.goldmark.parser.attribute]
+  title = true
