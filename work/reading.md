@@ -52,6 +52,8 @@ Upload: Janette W. Boughman (2001), Divergent sexual selection enhances reproduc
 - Essential — Nicholas J. Brideau, Heather A. Flores, Jun Wang, Shamoni Maheshwari, Xu Wang and Daniel A. Barbash (2006), *Two Dobzhansky-Muller genes interact to cause hybrid lethality in Drosophila*. [DOI](https://doi.org/10.1126/science.1133953). Crosses and rescue experiments, Hmr/Lhr interaction. Distinguish the schematic two-substitution model from actual hybrid genetic background; don't claim these are the only relevant genes.
 - Essential — Roger K. Butlin and Carole M. Smadja (2018), *Coupling, Reinforcement, and Speciation*. [DOI](https://doi.org/10.1086/695136). Definitions, linkage disequilibrium, empirical evidence from coincident versus scattered clines and distinction between reinforcement and coupling. Compare with Enos collapse.
 
+Inspected all three supplied main articles: boughman-2001-sensory, brideau-2006-incompatibility, butlin-2018-coupling. Brideau supplement not needed for narrowed claim. Outstanding: direct classical reinforcement evidence; see follow-up lit-reinforcement.
+
 ## lit-hybrids
 Upload: Schumer, Rosenthal & Andolfatto (2014), How common is homoploid hybrid speciation?; Hill & Zink (2018), Hybrid speciation in birds, with special reference to Darwin’s finches; Tate et al. (2009), Synthetic polyploids of Tragopogon miscellus and T. mirus; Symonds et al. (2010), Dynamics of polyploid formation in Tragopogon.
 

@@ -98,11 +98,17 @@ Extra: None.
 
 06-contact. Use a host shift or a comparable case. Draw the timing and location of encounters over one season. Explain sympatry, parapatry and the difficulty of ruling out earlier isolation. Ask what keeps differences associated as populations exchange genes.
 
-### [ ] lit-barriers · Lit · Medium · Mate choice and incompatibility
+### [x] lit-barriers · Lit · Medium · Mate choice and incompatibility
 
 Extra: Selected mate-choice experiment, barrier coupling review and genetics example. Split the batch if necessary.
 
 Prepare work/topics/barriers.md for 07–08 and 12. Look for tests separating preference from opportunity, a worked genetic incompatibility, and contrasting evidence on reinforcement and coupling. Record how each barrier was measured.
+
+### [ ] lit-reinforcement · Lit · Medium · Test reinforcement rather than infer it from overlap
+
+Extra: M. A. F. Noor (1995), Speciation driven by natural selection in Drosophila (Nature 375, 674–675); or a full primary experimental study testing reinforcement in Drosophila pseudoobscura/persimilis. 
+
+For 08 and 12, check controlled mating comparisons in contact versus isolation, hybrid cost evidence, and alternatives to reinforcement. Add measured outcomes and limitations to work/topics/barriers.md and a source note; distinguish direct evidence from the review's coupling examples.
 
 ### [ ] lit-hybrids · Lit · Medium · Hybrid origins and chromosome change
 
