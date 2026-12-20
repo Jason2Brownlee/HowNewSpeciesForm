@@ -68,7 +68,7 @@ Extra: A geographic speciation synthesis and the selected isolation or contact c
 
 Prepare work/topics/space.md for 04, 06 and 12. Separate geography from mechanisms of divergence. Find evidence that distinguishes past isolation from continuing exchange. Record which outcomes after renewed contact have actually been seen.
 
-### [ ] lit-zone · Lit · Medium · A persistent contact zone
+### [x] lit-zone · Lit · Medium · A persistent contact zone
 
 Extra: None (locate an accessible primary study with temporal sampling of a hybrid zone, ideally a documented secondary-contact history).
 

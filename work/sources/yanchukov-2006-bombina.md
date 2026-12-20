@@ -1,0 +1,14 @@
+# Yanchukov et al. (2006) · Fire-bellied toads at Stryi
+
+Alexey Yanchukov, Sebastian Hofman, Jacek M. Szymura, Sergey V. Mezhzherin, Sviatoslav Y. Morozov-Leonov, Nicholas H. Barton and Beate Nürnberger. *Hybridization of Bombina bombina and B. variegata (Anura, Discoglossidae) at a sharp ecotone in western Ukraine: comparisons across transects and over time*. Evolution 60:583–600. [Author-institution hosted paper and erratum](https://izan.kiev.ua/eng/deps/evolution_06.pdf). [DOI](https://doi.org/10.1554/04-739.1). Inspected full-text extracts of methods, results and discussion; screenshot retrieval failed, so figures not visually inspected. Historical survey known through this paper, supplement not inspected.
+
+## Evidence (12)
+- Methods, pp. 585–586; table 7: Stryi/Morshyn region, spring–summer 2000–2003; 535 individuals in 2000–01, 282 in 2002, 329 in 2003 (1,146 total, 72 sites). Morshyn site revisited annually; Dolishnie twice. Five enzyme loci, two nuclear DNA markers and mitochondrial marker, uneven coverage by year/site. Historical morphology survey published 1927; also intermediate forms reported in 1980 (secondary accounts).
+- Abstract, pp. 594–597, table 7: coincident genetic gradients, steep central transition at forest/elevation/aquatic habitat boundary; fitted width 2.3 km (inverse maximum allele-frequency slope, not full extent of hybrids). Historical morphological belts approximately match modern position and width; no historical site-level data, so no precise movement estimate or proof of continuous stationarity. Modern river-side introgression is asymmetric towards B. bombina territory.
+- Pp. 593–595, fig. 8, table 6: recombinant marker combinations dominate centrally. At Dolishnie in 2002, 74 adults, roughly two-thirds parental-like at sampled markers, others intermediate; nearby Stankiv (5 km away) had a single intermediate peak. Recombinants indicate inherited exchange beyond first-generation crosses; exact pedigrees and contemporary migration rates are not measured by these markers.
+
+## Interpretation
+Pp. 594–599: habitat preference (ponds versus puddles) and abrupt habitat boundary can reduce cross-boundary dispersal; selection and associations among loci can maintain gradients despite exchange. Narrow width alone does not imply a strong genome-wide barrier: fitted barrier at Stryi is weaker than in some wider transects. Flood transport proposed for the river pattern, not directly demonstrated. Local mixtures are not reliable indicators of the long-term fate of the zone. Historical comparison does not date initial contact or establish strict prior allopatry. No direct reinforcement test here.
+
+## Useful detail
+Dolishnie roadside puddles near forest edge: contrast parental-like and mixed marker types with Stankiv's intermediate peak. Use the long temporal comparison as main evidence, not the local snapshot. If using Fig. 2A later, consult the appended erratum.

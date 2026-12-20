@@ -31,6 +31,11 @@ Upload: Fitzpatrick et al. (2009), Pattern, process and geographic modes of spec
 
 Inspected (full supplied papers): fitzpatrick-2009-geography, feder-2003-rhagoletis, taylor-2006-enos. Synthesis: work/topics/space.md. No further upload needed for 04/06 beyond planned ecology batch. For 12, direct reinforcement evidence is assigned to lit-barriers; direct persistent hybrid-zone evidence is queued separately.
 
+## lit-zone
+Upload: None.
+
+- Inspected primary paper (full-text extracts): Yanchukov et al. (2006), *Hybridization of Bombina bombina and B. variegata (Anura, Discoglossidae) at a sharp ecotone in western Ukraine: comparisons across transects and over time*, [paper and erratum](https://izan.kiev.ua/eng/deps/evolution_06.pdf). See yanchukov-2006-bombina and space.md. Historical survey is indirect; no additional upload needed for the bounded persistence claim. Reinforcement remains assigned to lit-barriers.
+
 ## lit-ecology
 Upload: Dolph Schluter (2009), Evidence for ecological speciation and its alternative; Feder et al. (1994), Host fidelity is an effective premating barrier between sympatric races of the apple maggot fly; Filchak et al. (2000), Natural selection and sympatric divergence in the apple maggot Rhagoletis pomonella.
 
