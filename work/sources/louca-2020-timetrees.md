@@ -1,0 +1,4 @@
+# Louca & Pennell (2020) · Non-identifiability of diversification histories
+S. Louca & M. W. Pennell. Extant timetrees are consistent with a myriad of diversification histories. *Nature* 580, 502–505. https://doi.org/10.1038/s41586-020-2176-1. Abstract (https://pubmed.ncbi.nlm.nih.gov/32322065/) and authors' explanatory research page inspected; not full paper.
+
+Under generalised birth–death models, alternative time-varying speciation/extinction histories can have identical likelihood for the same extant timetree; the ambiguity is structural rather than merely small sample size. Does not make every possible constrained model unidentifiable or imply all phylogenetic inference is useless. Independent fossils, ecological observations or explicit restrictions can constrain inference. Use 14 as formal counterpart to the simple tree diagram, without implying the diagram itself proves the theorem.

@@ -196,7 +196,7 @@ Extra: None.
 
 14-opportunity. Compare filling a finite set of opportunities with organisms changing what later populations can do. Use a documented example of innovation or environmental modification. Ask what would distinguish slowing speciation from extinction or incomplete sampling. Leave the limits genuinely open.
 
-### [ ] red3 · Review · High · Does the model earn its biological interpretation?
+### [x] red3 · Review · High · Does the model earn its biological interpretation?
 
 Extra: Original model pages and any pivotal field material absent from the notes. Optional reader notes.
 

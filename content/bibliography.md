@@ -51,6 +51,10 @@ J. L. Feder, S. B. Opp, B. Wlazlo, K. Reynolds, W. Go and S. Spisak. 1994. “Ho
 
 J. L. Feder, S. H. Berlocher, J. B. Roethele, H. Dambroski, J. J. Smith, W. L. Perry, V. Gavrilovic, K. E. Filchak, J. Rull and M. Aluja. 2003. “Allopatric genetic origins for sympatric host-plant shifts and race formation in Rhagoletis.” *Proceedings of the National Academy of Sciences* 100, 10314–10319. [DOI](https://doi.org/10.1073/pnas.1730757100)
 
+## Feild et al. (2011) {#feild-2011-fossil-veins}
+
+T. S. Feild, T. J. Brodribb, A. Iglesias, D. S. Chatelet, A. Baresch, G. R. Upchurch Jr., B. Gomez, B. A. R. Mohr, C. Coiffard, J. Kvacek and C. Jaramillo. 2011. “Fossil evidence for Cretaceous escalation in angiosperm leaf vein evolution.” *Proceedings of the National Academy of Sciences* 108, 8363–8366. [DOI](https://doi.org/10.1073/pnas.1014456108)
+
 ## Filchak, Roethele and Feder (2000) {#filchak-2000-selection}
 
 K. E. Filchak, J. B. Roethele and J. L. Feder. 2000. “Natural selection and sympatric divergence in the apple maggot Rhagoletis pomonella.” *Nature* 407, 739–742. [DOI](https://doi.org/10.1038/35037578)
@@ -75,6 +79,10 @@ L. J. Harmon and S. Harrison. 2015. “Species diversity is dynamic and unbounde
 
 Geoffrey E. Hill and Robert M. Zink. 2018. “Hybrid speciation in birds, with special reference to Darwin’s finches.” *Journal of Avian Biology*, e01879. [DOI](https://doi.org/10.1111/jav.01879)
 
+## Kinney et al. (2025) {#kinney-2025-collapse}
+
+Mackenzie H. Kinney, Stephanie Blain and Dolph Schluter. 2025. “Experimental test of hybrid fitness change as a cause of species collapse following species invasion.” *Proceedings of the Royal Society B* 292, 20251457. [DOI](https://doi.org/10.1098/rspb.2025.1457)
+
 ## Lamichhaney et al. (2018) {#lamichhaney-2018-hybrid}
 
 Sangeet Lamichhaney, Fan Han, Matthew T. Webster, Leif Andersson, B. Rosemary Grant and Peter R. Grant. 2018. “Rapid hybrid speciation in Darwin’s finches.” *Science* 359, 224–228. [DOI](https://doi.org/10.1126/science.aao4593)
@@ -82,6 +90,10 @@ Sangeet Lamichhaney, Fan Han, Matthew T. Webster, Leif Andersson, B. Rosemary Gr
 ## Losos et al. (1998) {#losos-1998-anoles}
 
 Jonathan B. Losos, Todd R. Jackman, Allan Larson, Kevin de Queiroz and Lourdes Rodríguez-Schettino. 1998. “Contingency and determinism in replicated adaptive radiations of island lizards.” *Science* 279, 2115–2118. [DOI](https://doi.org/10.1126/science.279.5359.2115)
+
+## Louca and Pennell (2020) {#louca-2020-timetrees}
+
+Stilianos Louca and Matthew W. Pennell. 2020. “Extant timetrees are consistent with a myriad of diversification histories.” *Nature* 580, 502–505. [DOI](https://doi.org/10.1038/s41586-020-2176-1)
 
 ## Matute (2010) {#matute-2010-gametic}
 

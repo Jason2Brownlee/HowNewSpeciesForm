@@ -14,13 +14,13 @@ This is a different kind of advantage from the one enjoyed by an animal that is 
 
 We can explore this with a small imaginary population. Give its members two feeding strategies, A and B. A specialises in open water and B near the bottom. Assume the foods renew, that offspring inherit their parent's strategy intact, and that there is no immigration or mutation during our experiment. For now, leave mating out of the picture.
 
-Suppose the lake can sustain 100 fish of either strategy living alone. Members of the same type compete strongly with one another. Members of different types still compete, but only half as strongly. For a fish of type A, two B neighbours have the same effect as one A neighbour. The reverse holds for B. These are assumptions, not measurements of a lake.
+Suppose the lake can sustain 100 fish of either strategy living alone. Members of the same type compete strongly with one another. Members of different types still compete, but only half as strongly. For a fish of type A, two B neighbours have the same effect as one A neighbour. The reverse holds for B. These are assumptions, not measurements of a lake. We treat population growth as continuous and ignore chance fluctuations; the model allows fractional numbers of fish as a mathematical convenience.
 
 Begin with 100 A fish, a population that is just replacing its losses. Introduce a very small number of B fish. They experience competition equivalent to about 50 fish of their own type, well below the 100 they could sustain. In our model their births exceed their deaths. As B increases, however, its members begin to encounter more of their own kind as competitors. Their advantage dwindles.
 
 Now imagine the opposite experiment: introduce a few A fish into a settled population of 100 B. A increases for exactly the same reason. Ecologists call this *mutual invasibility*: each type can increase when introduced at low abundance into an established population of the other. A real newcomer might still die by chance before leaving descendants.
 
-Where does this lead? In this simple model, both numbers settle near 67. Each type experiences competition equivalent to about 67 fish of its own type plus half that many of the other: roughly 100. Both are replacing their losses. The lake supports more fish than it could if all fed in the same way.
+Where does this lead? In this simple model, both numbers settle near 67. Each type experiences competition equivalent to about 67 fish of its own type plus half that many of the other: roughly 100. Both are replacing their losses. If one type becomes more numerous at the expense of the other, the balance of competition favours the type that has lost ground. Mutual invasion leads to stable coexistence under these simple growth rules; other ecological interactions need not settle into such a balance. The lake supports more fish than it could if all fed in the same way.
 
 ## The Advantage Changes Hands {#advantage}
 

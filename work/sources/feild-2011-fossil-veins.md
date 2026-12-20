@@ -1,0 +1,4 @@
+# Feild et al. (2011) · Dating the vein-density increase
+T. S. Feild et al. Fossil evidence for Cretaceous escalation in angiosperm leaf vein evolution. *PNAS* 108, 8363–8366. https://doi.org/10.1073/pnas.1014456108. PubMed abstract inspected https://pubmed.ncbi.nlm.nih.gov/21536892/; full text blocked on attempted retrieval.
+
+Fossil angiosperm vein densities remain low through the first ~30 Myr of the sampled record, overlapping non-angiosperms. Two phases of increase: mid-Cretaceous values surpass other plants; modern megathermal rainforest upper values appear near the Cretaceous–Palaeogene transition. Authors infer that potential ecosystem changes lagged early taxonomic diversification. Direct fossil measurements of veins, not ancient gas exchange, rainfall or speciation rates. Complements Boyce 2009; use narrow abstract-supported chronology in 14, not numerical thresholds or causal estimates.

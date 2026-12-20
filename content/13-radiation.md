@@ -30,7 +30,7 @@ There are at least two ways to explain the resemblance. Perhaps the ancestral tw
 
 ## Two Kinds of Resemblance {#trees}
 
-The researchers constructed a separate family tree using mitochondrial DNA sequences from 55 species, including two relatives outside the group of interest. DNA provides evidence of ancestry independently of the body measurements used to compare ecological forms.
+The researchers constructed a separate family tree using mitochondrial DNA sequences from 55 species, including two relatives outside the group of interest. DNA provides evidence of ancestry independently of the body measurements used to compare ecological forms. The mitochondrial tree traces one inherited part of the genome; exchange between species or different histories of genes can make it differ from the species tree.
 
 Look at [Figure 13.1](#fig-13-01). In this schematic example, the twig lizard on island A is more closely related to the trunk-ground and crown lizards on its own island than to the twig lizard on island B. Its closest ecological counterpart lives on island B. The two kinds of resemblance tell different stories.
 
