@@ -29,6 +29,8 @@ Upload: Fitzpatrick et al. (2009), Pattern, process and geographic modes of spec
 - Essential — Jeffrey L. Feder et al. (2003), *Allopatric genetic origins for sympatric host-plant shifts and race formation in Rhagoletis*. [Open full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC193558/). Gene trees, geographic sampling, proposed historical sequence and alternatives. Serious challenge to a purely sympatric origin story; distinguish origin of variants from present host-race divergence. Reuse in ecology.
 - Essential — Eric B. Taylor et al. (2006), *Speciation in reverse: morphological and genetic evidence of the collapse of a three-spined stickleback (Gasterosteus aculeatus) species pair*. [DOI](https://doi.org/10.1111/j.1365-294X.2005.02794.x); [author-hosted PDF](https://www.zoology.ubc.ca/~etaylor/Enos2006.pdf). Sampling chronology, morphological/genetic results and discussion of causes. Reuse in radiation; compare fusion with finch persistence, not a claim that Enos represents documented geographic reunion.
 
+Inspected (full supplied papers): fitzpatrick-2009-geography, feder-2003-rhagoletis, taylor-2006-enos. Synthesis: work/topics/space.md. No further upload needed for 04/06 beyond planned ecology batch. For 12, direct reinforcement evidence is assigned to lit-barriers; direct persistent hybrid-zone evidence is queued separately.
+
 ## lit-ecology
 Upload: Dolph Schluter (2009), Evidence for ecological speciation and its alternative; Feder et al. (1994), Host fidelity is an effective premating barrier between sympatric races of the apple maggot fly; Filchak et al. (2000), Natural selection and sympatric divergence in the apple maggot Rhagoletis pomonella.
 

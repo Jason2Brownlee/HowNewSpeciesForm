@@ -62,11 +62,17 @@ Review 01–03. Test chronology, taxonomic claims and the scope of the working d
 
 ## Part II · How Populations Split
 
-### [ ] lit-space · Lit · Medium · Isolation and secondary contact
+### [x] lit-space · Lit · Medium · Isolation and secondary contact
 
 Extra: A geographic speciation synthesis and the selected isolation or contact case.
 
 Prepare work/topics/space.md for 04, 06 and 12. Separate geography from mechanisms of divergence. Find evidence that distinguishes past isolation from continuing exchange. Record which outcomes after renewed contact have actually been seen.
+
+### [ ] lit-zone · Lit · Medium · A persistent contact zone
+
+Extra: None (locate an accessible primary study with temporal sampling of a hybrid zone, ideally a documented secondary-contact history).
+
+For 12, find evidence distinguishing a maintained hybrid zone from a transient mixture or moving boundary. Record sampling dates, spatial clines, evidence for exchange and the limits of inferring previous isolation. Add a short entry to work/topics/space.md and a source note. Coordinate with lit-barriers for reinforcement rather than duplicating that task.
 
 ### [ ] lit-ecology · Lit · Medium · Food, habitat and timing
 
