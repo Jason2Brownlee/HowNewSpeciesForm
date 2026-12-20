@@ -166,7 +166,7 @@ Extra: Boyce et al. (2009), Angiosperm leaf vein evolution was physiologically a
 
 For 14, check the measured trait, fossil chronology, functional link to water and carbon exchange, and the boundary between measured physiology and hypothesised downstream ecological diversification. Add a source note and a short extension to work/topics/radiation.md. If unavailable, narrow the claim or find an open primary substitute; do not repeat the limits debate.
 
-### [ ] ch10 · Chapter · Medium · When Being Rare Helps
+### [x] ch10 · Chapter · Medium · When Being Rare Helps
 
 Extra: None.
 

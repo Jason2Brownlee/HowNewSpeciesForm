@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="450" viewBox="0 0 720 450">
+<rect width="720" height="450" fill="white"/>
+<g font-family="Arial, sans-serif" font-size="23" fill="#202020" stroke="none">
+<text x="360" y="32" text-anchor="middle">Net growth per fish per time unit</text>
+<g fill="none" stroke="#202020" stroke-width="2.5">
+<path d="M105 63 V310 H650"/><path d="M105 186 H650" stroke="#999"/><path d="M105 76 H96 M105 186 H96 M105 296 H96"/>
+<path d="M105 76 L650 296" stroke-width="3.5"/><path d="M105 296 L650 76" stroke-width="3.5" stroke-dasharray="12 8"/>
+<path d="M105 310 V320 M377.5 310 V320 M650 310 V320"/>
+<path d="M180 375 H335 M325 366 L335 375 L325 384 M575 375 H420 M430 366 L420 375 L430 384"/>
+</g>
+<text x="88" y="84" text-anchor="end">+⅓</text><text x="88" y="194" text-anchor="end">0</text><text x="88" y="304" text-anchor="end">−⅓</text>
+<text x="135" y="74">A (solid)</text><text x="620" y="74" text-anchor="end">B (dashed)</text>
+<circle cx="377.5" cy="186" r="5" fill="#202020"/>
+<text x="377.5" y="116" text-anchor="middle">Both replace losses</text>
+<text x="105" y="344" text-anchor="middle">0%</text><text x="377.5" y="344" text-anchor="middle">50%</text><text x="650" y="344" text-anchor="middle">100%</text>
+<text x="377.5" y="409" text-anchor="middle">Proportion of fish using A</text>
+<text x="377.5" y="438" text-anchor="middle" font-size="20">Arrows: change in composition</text>
+</g></svg>

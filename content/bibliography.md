@@ -3,6 +3,10 @@ title = "Bibliography"
 weight = 90
 +++
 
+## Bolnick (2004) {#bolnick-2004-competition}
+
+Daniel I. Bolnick. 2004. “Can intraspecific competition drive disruptive selection? An experimental test in natural populations of sticklebacks.” *Evolution* 58, 608–618. [DOI](https://doi.org/10.1111/j.0014-3820.2004.tb01683.x)
+
 ## Boughman (2001) {#boughman-2001-sensory}
 
 Janette W. Boughman. 2001. “Divergent sexual selection enhances reproductive isolation in sticklebacks.” *Nature* 411, 944–948. [DOI](https://doi.org/10.1038/35082064)
@@ -26,6 +30,10 @@ Mary Ann Clark, Jung Choi and Matthew Douglas. 2018. *Biology 2e*. OpenStax, Ric
 ## De Queiroz (2007) {#de-queiroz-2007-species}
 
 Kevin de Queiroz. 2007. “Species Concepts and Species Delimitation.” *Systematic Biology* 56, 879–886. [DOI](https://doi.org/10.1080/10635150701701083)
+
+## Dieckmann and Doebeli (1999) {#dieckmann-1999-branching}
+
+Ulf Dieckmann and Michael Doebeli. 1999. “On the origin of species by sympatric speciation.” *Nature* 400, 354–357. [DOI](https://doi.org/10.1038/22521)
 
 ## Feder et al. (1994) {#feder-1994-fidelity}
 
