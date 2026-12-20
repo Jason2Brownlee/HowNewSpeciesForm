@@ -1,0 +1,21 @@
+from: markdown-implicit_figures
+number-sections: true
+to: latex
+pdf-engine: xelatex
+output-file: build/out/paperback.pdf
+metadata-file: build/book.yaml
+filters:
+  - build/figure.lua
+template: build/book.tex
+include-in-header: build/style.tex
+variables:
+  print: true
+  documentclass: book
+  classoption: [twoside, openright]
+  fontsize: 11pt
+  geometry: [paperwidth=6in, paperheight=9in, inner=0.8in, outer=0.65in, top=0.75in, bottom=0.8in]
+  mainfont: Noto Serif
+  sansfont: Noto Sans
+  linestretch: 1.12
+  linkcolor: black
+  urlcolor: black

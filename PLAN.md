@@ -256,7 +256,7 @@ Extra: Your preface notes (rough points are fine), desired credited author name,
 
 Write a short preface in the author's voice from the supplied notes; do not invent personal history. Finalise the draft content/copyright.md and its terse AI disclosure. Record publication metadata in work/publication.md for the build; use explicit unknowns rather than invented identities/rights. Plan generated title page, contents and front/back matter order; bibliography and further reading already exist. Acknowledge people only with author-supplied details. Leave index, glossary, dedication and other optional matter out unless genuinely useful. Confirm which elements are publication-only so Hugo remains usable. If notes are incomplete, draft what is supportable and make only one concise list of decisions for the build task.
 
-### [ ] publication-build · Edit · High · Reproducible Pandoc publication pipeline
+### [x] publication-build · Edit · High · Reproducible Pandoc publication pipeline
 
 Extra: None initially. Optional preferred typography, cover art or local Pandoc/TeX versions; use work/publication.md from the preceding task.
 

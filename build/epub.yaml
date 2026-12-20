@@ -1,0 +1,13 @@
+from: markdown-implicit_figures
+to: epub3
+output-file: build/out/book.epub
+metadata-file: build/book.yaml
+filters:
+  - build/figure.lua
+css: build/epub.css
+split-level: 2
+toc-depth: 2
+# Visible contents is inserted after the preface by merge.py; native nav is always generated.
+toc: false
+epub-title-page: true
+# epub-cover-image: build/cover.jpg

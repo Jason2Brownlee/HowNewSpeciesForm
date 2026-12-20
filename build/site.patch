@@ -1,0 +1,31 @@
+--- a/layouts/baseof.html
++++ b/layouts/baseof.html
+@@ -7,7 +7,7 @@
+ <link rel="stylesheet" href="{{ "book.css" | relURL }}">
+ </head>
+ <body>
+-<header><a href="{{ site.Home.RelPermalink }}">{{ if .IsHome }}An illustrated monograph{{ else }}{{ site.Title }} · Contents{{ end }}</a></header>
++<header><a href="{{ site.Home.RelPermalink }}">{{ if .IsHome }}{{ site.Title }}{{ else }}{{ site.Title }} · Contents{{ end }}</a></header>
+ <main>{{ block "main" . }}{{ end }}</main>
+ </body>
+ </html>
+--- a/layouts/home.html
++++ b/layouts/home.html
+@@ -4,8 +4,17 @@
+ {{ $parts := dict "I" "The Puzzle of Species" "II" "How Populations Split" "III" "The Dynamics of Diversification" "IV" "Bringing It Together" "end" "Reading and Sources" }}
+ {{ $last := "" }}
+ {{ range site.RegularPages.ByWeight }}
++  {{ if eq .File.ContentBaseName "preface" }}
++  <a class="entry" href="{{ .RelPermalink }}">{{ .Title }}</a>
++  {{ else }}
+   {{ $p := .Params.part | default "end" }}
+   {{ if ne $last $p }}<h2>{{ if ne $p "end" }}{{ $p }} · {{ end }}{{ index $parts $p }}</h2>{{ $last = $p }}{{ end }}
+   <a class="entry" href="{{ .RelPermalink }}">{{ if .Params.part }}<span>{{ printf "%02d" .Weight }}</span>{{ end }}{{ .Title }}</a>
++  {{ end }}
++{{ end }}
++{{ if or (fileExists "static/downloads/book.epub") (fileExists "static/downloads/screen.pdf") }}
++<h2>Downloads</h2>
++{{ if fileExists "static/downloads/book.epub" }}<a class="entry" href="{{ "downloads/book.epub" | relURL }}">EPUB</a>{{ end }}
++{{ if fileExists "static/downloads/screen.pdf" }}<a class="entry" href="{{ "downloads/screen.pdf" | relURL }}">PDF</a>{{ end }}
+ {{ end }}
+ {{ end }}

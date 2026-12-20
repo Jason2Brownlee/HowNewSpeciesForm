@@ -1,0 +1,22 @@
+\documentclass[$fontsize$,$for(classoption)$$classoption$$sep$,$endfor$]{$documentclass$}
+\usepackage[$for(geometry)$$geometry$$sep$,$endfor$]{geometry}
+\usepackage{fontspec}
+\setmainfont{$mainfont$}
+\setsansfont{$sansfont$}
+\usepackage{graphicx,xcolor,booktabs,longtable,array,calc,caption,setspace}
+$if(print)$
+\usepackage[draft,bookmarks=false]{hyperref}
+$else$
+\usepackage{hyperref}
+\hypersetup{pdftitle={$title-meta$},pdfauthor={$author-meta$},colorlinks=true,linkcolor=$linkcolor$,urlcolor=$urlcolor$,citecolor=$linkcolor$,pdfpagelabels=true,bookmarksopen=true}
+$endif$
+\title{$title$}
+\author{$for(author)$$author$$sep$ \and $endfor$}
+\date{}
+$for(header-includes)$
+$header-includes$
+$endfor$
+\begin{document}
+\setstretch{$linestretch$}
+$body$
+\end{document}

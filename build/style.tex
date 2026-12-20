@@ -1,0 +1,51 @@
+% Shared visual style; page size, margins and text size are in target YAML.
+\usepackage{titlesec}
+\usepackage{etoolbox}
+\usepackage{emptypage}
+\setcounter{secnumdepth}{0}
+\setcounter{tocdepth}{0}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.55em plus 0.15em minus 0.1em}
+\setlength{\emergencystretch}{2em}
+\raggedbottom
+\widowpenalty=7000
+\clubpenalty=7000
+\titleformat{\chapter}[display]{\normalfont\sffamily\bfseries\huge}{\Large\chaptername\ \thechapter}{0.55em}{}
+\titleformat{name=\chapter,numberless}[display]{\normalfont\sffamily\bfseries\huge}{}{0pt}{}
+\titlespacing*{\chapter}{0pt}{0pt}{1.3em}
+\titleformat{\section}{\normalfont\sffamily\bfseries\large}{}{0pt}{}
+\titleformat{\subsection}{\normalfont\sffamily\bfseries\normalsize}{}{0pt}{}
+\titlespacing*{\section}{0pt}{1.25em}{0.35em}
+\titlespacing*{\subsection}{0pt}{0.9em}{0.3em}
+\pagestyle{plain}
+\renewcommand{\contentsname}{Contents}
+\makeatletter
+\renewcommand{\maketitle}{%
+  \begin{titlepage}\thispagestyle{empty}\centering
+  \vspace*{0.22\textheight}
+  {\sffamily\bfseries\Huge\@title\par}
+  \vspace{2em}{\Large\@author\par}
+  \end{titlepage}}
+\makeatother
+\newcounter{none}
+\captionsetup{labelformat=empty,font=small,justification=raggedright,singlelinecheck=false}
+\setkeys{Gin}{width=\linewidth,height=0.64\textheight,keepaspectratio}
+\makeatletter
+\def\fps@figure{htbp}
+\makeatother
+\providecommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\providecommand{\passthrough}[1]{#1}
+\providecommand{\pandocbounded}[1]{#1}
+\providecommand{\pandocstablesubcaption}[1]{#1}
+% Copyright belongs on the verso of the title leaf, even with openright.
+\newcommand{\copyrightpage}[1]{%
+  \clearpage\thispagestyle{empty}\phantomsection\label{copyright}%
+  \addcontentsline{toc}{chapter}{#1}%
+  \vspace*{0.22\textheight}%
+  {\sffamily\bfseries\Large #1\par}\vspace{1em}}
+% Some releases of Noto Serif omit the true mathematical minus sign.
+\usepackage{newunicodechar}
+\newunicodechar{−}{\ensuremath{-}}
+\newcommand{\prefacespacing}{%
+  \begingroup\setstretch{1.02}\setlength{\parskip}{0.4em}}
+\newcommand{\restoreprefacespacing}{\par\clearpage\endgroup}

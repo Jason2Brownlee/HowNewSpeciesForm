@@ -35,3 +35,24 @@ we will offer downloads of the epub and pdf on the books homepage later, also li
 
 simplify the homepage
 
+notes
+- keep the pandoc pipeline simple
+- simple make targets, config in yaml and latex/style files so they can be tweaked independently
+modern look and feel
+no fancy fonts so that it works for kdp without issue
+no epub/pdf checks, just keep it simple and modern/miminalistic looking
+i like a title page and a toc
+copyright appears up the front near preface.
+i'll supply a cover for the epub later, just comment out that part for now in the cfg
+put the files in build/ i guess. just name the files simply
+separate front/back matter, ensure back matter does not appear in the last part in epub, a common issue with pandoc
+
+---
+
+todo
+- simplify project readme
+	- what is this
+	- where to read
+	- how/why it was made
+	- dir structure
+	- make targets
