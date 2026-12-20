@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360"><title>Compatible mates for a rare plant</title><rect width="720" height="360" fill="white"/>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M1 1L7 4L1 7" fill="none" stroke="#202020"/></marker><g id="dip"><circle r="12" fill="white" stroke="#202020" stroke-width="2.5"/></g><g id="tet"><rect x="-13" y="-13" width="26" height="26" fill="#ededed" stroke="#202020" stroke-width="3"/></g></defs>
+<g font-family="Arial,sans-serif" font-size="23" text-anchor="middle" fill="#202020"><text x="180" y="30" font-weight="bold">Self-fertilisation</text><text x="540" y="30" font-weight="bold">Cross with a diploid</text>
+<g><use href="#dip" x="90" y="70"/><use href="#dip" x="270" y="70"/><use href="#dip" x="90" y="130"/><use href="#dip" x="270" y="130"/><use href="#tet" x="180" y="100"/><use href="#dip" x="450" y="70"/><use href="#dip" x="630" y="70"/><use href="#dip" x="450" y="130"/><use href="#dip" x="630" y="130"/><use href="#tet" x="540" y="100"/></g>
+<g fill="none" stroke="#202020" stroke-width="2.5" marker-end="url(#a)"><path d="M180 84C135 40 230 40 195 85"/><path d="M462 73L525 94"/><path d="M180 120V190"/><path d="M540 120V190"/></g>
+<text x="180" y="157" font-size="20">AB + AB</text><text x="540" y="157" font-size="20">AB + A</text>
+<use href="#tet" x="125" y="217"/><use href="#tet" x="180" y="217"/><use href="#tet" x="235" y="217"/>
+<path d="M540 201L557 231H523Z" fill="white" stroke="#202020" stroke-width="2.5"/>
+<text x="180" y="261">Compatible descendants</text><text x="540" y="261">Possibly poor fertility</text>
+<path d="M360 43V280" stroke="#202020" stroke-width="1.5"/>
+<use href="#dip" x="100" y="317"/><text x="164" y="324" font-size="20">Diploid</text><use href="#tet" x="290" y="317"/><text x="365" y="324" font-size="20">Tetraploid</text><path d="M486 303L501 329H471Z" fill="white" stroke="#202020" stroke-width="2.5"/><text x="576" y="324" font-size="20">Triploid</text></g></svg>

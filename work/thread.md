@@ -17,3 +17,5 @@ One short entry per chapter. Keep the distinction, figure and handoff that later
 07 — Encounter opportunity differs from mate response; learned cues and genetic traits can travel separately, and signal–preference associations can persist or dissolve (Fig. 7.1). Handoff: incompatibility after mating.
 
 08 — Compatible substitutions can interact harmfully in hybrids (Fig. 8.1); successive barriers restrict exchange, and selection against costly crosses may strengthen isolation without establishing that reinforcement occurred in nature. Handoff: hybrid ancestry as a route to a new lineage.
+
+09 — Hybrid ancestry differs from isolation caused by hybridisation; fertile finch relatives and chromosome-doubled goat's-beards illustrate two routes (Fig. 9.1), while access to compatible mates conditions establishment (Fig. 9.2). Handoff: can ecological rarity help a new population persist?

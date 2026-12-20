@@ -134,7 +134,7 @@ Extra: None.
 
 08-incompatibility. Walk through two substitutions that work in their own populations but interact badly in hybrids. Draw the simple genetic model. Explain barriers before and after mating, why barriers may act together, and when selection might favour avoiding a cross.
 
-### [ ] ch09 · Chapter · Medium · New Species in a Hurry
+### [x] ch09 · Chapter · Medium · New Species in a Hurry
 
 Extra: None.
 

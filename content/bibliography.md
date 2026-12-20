@@ -63,6 +63,18 @@ Sangeet Lamichhaney, Fan Han, Matthew T. Webster, Leif Andersson, B. Rosemary Gr
 
 Daniel R. Matute. 2010. “Reinforcement of Gametic Isolation in Drosophila.” *PLOS Biology* 8, e1000341. [DOI](https://doi.org/10.1371/journal.pbio.1000341)
 
+## Schumer, Rosenthal and Andolfatto (2014) {#schumer-2014-homoploid}
+
+Molly Schumer, Gil G. Rosenthal and Peter Andolfatto. 2014. “How common is homoploid hybrid speciation?” *Evolution* 68, 1553–1560. [DOI](https://doi.org/10.1111/evo.12399)
+
+## Symonds, Soltis and Soltis (2010) {#symonds-2010-dynamics}
+
+V. Vaughan Symonds, Pamela S. Soltis and Douglas E. Soltis. 2010. “Dynamics of polyploid formation in Tragopogon (Asteraceae): recurrent formation, gene flow, and population structure.” *Evolution* 64, 1984–2003. [DOI](https://doi.org/10.1111/j.1558-5646.2010.00978.x)
+
+## Tate et al. (2009) {#tate-2009-polyploids}
+
+Jennifer A. Tate, V. Vaughan Symonds, Andrew N. Doust, Richard J. A. Buggs, Evgeny Mavrodiev, Lucas C. Majure, Pamela S. Soltis and Douglas E. Soltis. 2009. “Synthetic polyploids of Tragopogon miscellus and T. mirus (Asteraceae): 60 years after Ownbey’s discovery.” *American Journal of Botany* 96, 979–988. [DOI](https://doi.org/10.3732/ajb.0800299)
+
 ## Taylor et al. (2006) {#taylor-2006-enos}
 
 E. B. Taylor, J. W. Boughman, M. Groenenboom, M. Sniatynski, D. Schluter and J. L. Gow. 2006. “Speciation in reverse: morphological and genetic evidence of the collapse of a three-spined stickleback (Gasterosteus aculeatus) species pair.” *Molecular Ecology* 15, 343–355. [DOI](https://doi.org/10.1111/j.1365-294X.2005.02794.x)

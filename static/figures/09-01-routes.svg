@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 500" width="720" height="500">
+<title>Two routes from hybrid ancestry</title><rect width="720" height="500" fill="white"/>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M1 1L7 4L1 7" fill="none" stroke="#202020"/></marker></defs>
+<g font-family="Arial,sans-serif" font-size="22" fill="#202020" text-anchor="middle">
+<text x="360" y="32" font-weight="bold">Birds · no doubling</text>
+<g fill="#ededed" stroke="#202020" stroke-width="2.5"><rect x="24" y="54" width="185" height="82" rx="8"/><rect x="269" y="54" width="182" height="82" rx="8"/><rect x="511" y="54" width="185" height="82" rx="8"/></g>
+<text x="116" y="85">Two species</text><text x="116" y="112">breed</text><text x="360" y="85">Fertile hybrid</text><text x="360" y="112">descendants</text><text x="604" y="85">Relatives breed</text><text x="604" y="112">together</text>
+<path d="M215 95H260 M457 95H502" stroke="#202020" stroke-width="2.5" marker-end="url(#arrow)" fill="none"/>
+<path d="M24 160H696" stroke="#202020" stroke-width="2"/>
+<text x="360" y="195" font-weight="bold">Plants · chromosome doubling</text>
+<g fill="#ededed" stroke="#202020" stroke-width="2.5"><rect x="24" y="221" width="185" height="90" rx="8"/><rect x="269" y="221" width="182" height="90" rx="8"/><rect x="511" y="221" width="185" height="90" rx="8"/></g>
+<text x="116" y="247">A + B → AB</text><text x="116" y="274">12 chromosomes</text><text x="116" y="299" font-size="20">Poor pairing</text>
+<text x="360" y="247">AABB</text><text x="360" y="274">24 chromosomes</text><text x="360" y="299" font-size="20">Partners for pairing</text>
+<text x="604" y="247">AB gametes</text><text x="604" y="274">12 chromosomes</text><text x="604" y="299" font-size="20">Regular meiosis</text>
+<path d="M215 266H260 M457 266H502" stroke="#202020" stroke-width="2.5" marker-end="url(#arrow)" fill="none"/>
+<text x="240" y="213" font-size="20">Double</text>
+<path d="M604 315V340H184V365" stroke="#202020" stroke-width="2.5" marker-end="url(#arrow)" fill="none"/><path d="M604 315V365" stroke="#202020" stroke-width="2.5" stroke-dasharray="7 5" marker-end="url(#arrow)" fill="none"/>
+<g fill="white" stroke="#202020" stroke-width="2.5"><rect x="24" y="373" width="320" height="88" rx="8"/><rect x="376" y="373" width="320" height="88" rx="8" stroke-dasharray="7 5"/></g>
+<text x="184" y="399">AB + AB → AABB</text><text x="184" y="426">24 chromosomes</text><text x="184" y="451" font-size="20">Compatible offspring possible</text><text x="536" y="399">AB + A → AAB</text><text x="536" y="426">18 chromosomes</text><text x="536" y="451" font-size="20">Predicted poor fertility</text>
+<text x="360" y="488" font-size="20">Arrows show reproduction or chromosome change.</text></g></svg>
