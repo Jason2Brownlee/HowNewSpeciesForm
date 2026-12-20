@@ -86,7 +86,7 @@ Extra: None.
 
 04-separation. Use one geographic split. Replay it with different initial samples, selection pressures and lengths of isolation. Show why distinct histories alone leave the outcome of renewed contact open. Draw the reunion.
 
-### [ ] ch05 · Chapter · Medium · Different Ways of Making a Living
+### [x] ch05 · Chapter · Medium · Different Ways of Making a Living
 
 Extra: None.
 

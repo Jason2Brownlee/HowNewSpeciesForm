@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 480" width="720" height="480">
+<title>Genotype survival under two prewinter temperatures</title>
+<rect width="720" height="480" fill="white"/>
+<g font-family="Arial, sans-serif" font-size="24" fill="#202020">
+<text x="360" y="32" text-anchor="middle">Survival to adult emergence (%)</text>
+<g text-anchor="end"><text x="100" y="73">50</text><text x="100" y="133">40</text><text x="100" y="193">30</text><text x="100" y="253">20</text><text x="100" y="313">10</text><text x="100" y="373">0</text></g>
+<g stroke="#ededed" stroke-width="2"><path d="M115 65H570 M115 125H570 M115 185H570 M115 245H570 M115 305H570"/></g>
+<path d="M115 65V365H570" fill="none" stroke="#202020" stroke-width="3"/>
+<g stroke="#202020" stroke-width="3" fill="none"><path d="M225 125L460 305"/><path d="M225 197L460 221" stroke-dasharray="10 7"/></g>
+<g fill="#202020"><circle cx="225" cy="125" r="7"/><circle cx="460" cy="305" r="7"/></g>
+<g fill="white" stroke="#202020" stroke-width="3"><path d="M225 188l9 16h-18Z"/><path d="M460 212l9 16h-18Z"/></g>
+<text x="207" y="112" text-anchor="end">40</text><text x="207" y="187" text-anchor="end">28</text>
+<text x="477" y="228">24 · 80/80</text><text x="477" y="312">10 · 100/100</text>
+<g text-anchor="middle"><text x="225" y="397">22°C</text><text x="460" y="397">26°C</text><text x="345" y="431">Prewinter temperature</text><text x="345" y="462" font-size="22">Both followed by 30 weeks of chilling</text></g>
+</g></svg>

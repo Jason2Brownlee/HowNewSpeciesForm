@@ -15,6 +15,14 @@ Mary Ann Clark, Jung Choi and Matthew Douglas. 2018. *Biology 2e*. OpenStax, Ric
 
 Kevin de Queiroz. 2007. “Species Concepts and Species Delimitation.” *Systematic Biology* 56, 879–886. [DOI](https://doi.org/10.1080/10635150701701083)
 
+## Feder et al. (1994) {#feder-1994-fidelity}
+
+J. L. Feder, S. B. Opp, B. Wlazlo, K. Reynolds, W. Go and S. Spisak. 1994. “Host fidelity is an effective premating barrier between sympatric races of the apple maggot fly.” *Proceedings of the National Academy of Sciences* 91, 7990–7994. [DOI](https://doi.org/10.1073/pnas.91.17.7990)
+
+## Filchak, Roethele and Feder (2000) {#filchak-2000-selection}
+
+K. E. Filchak, J. B. Roethele and J. L. Feder. 2000. “Natural selection and sympatric divergence in the apple maggot Rhagoletis pomonella.” *Nature* 407, 739–742. [DOI](https://doi.org/10.1038/35037578)
+
 ## Fitzpatrick, Fordyce and Gavrilets (2009) {#fitzpatrick-2009-geography}
 
 B. M. Fitzpatrick, J. A. Fordyce and S. Gavrilets. 2009. “Pattern, process and geographic modes of speciation.” *Journal of Evolutionary Biology* 22, 2342–2347. [DOI](https://doi.org/10.1111/j.1420-9101.2009.01833.x)
