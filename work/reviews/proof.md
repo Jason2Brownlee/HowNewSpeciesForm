@@ -9,3 +9,12 @@
 - Bibliography: 33 distinct cited bibliography anchors, all present and none unused (plus unfragmented bibliography link in further reading). Prior references audit and source notes remain the basis for editions, locators and scientific evidence. External URLs and original papers not reverified in this pass; no new evidence or substantive claims added.
 
 Remaining: build locally with Hugo and check rendered contents, chapter navigation, figure and reference links; print representative dense panels (01.1, 09.1, 11.1) at intended text width and inspect caption/page breaks. Current CSS is a reading-site stylesheet, not a complete 6×9 typesetting specification. A single scoped rendered-proof continuation is queued; repair only demonstrated issues. If the sample is satisfactory, no further editorial round is warranted.
+
+## Rendered-proof close-out
+
+**Verdict: ready for personal reading in Hugo, on the author's local rendering confirmation and the source proof. Not a final paperback proof.**
+
+- The author reports that everything renders well and explicitly waives screenshots. Accepted this as a local visual sign-off, not as evidence of a physical print sample or individual link clicks.
+- Independently rechecked all 17 regular-page titles and weights against the contents template, the home link and the preceding/following-page template, and all 89 relref targets (including fragments). All 18 diagram assets exist. Representative checks included the references in 01, 09 and 11, the chapter link from 09 to 01 and the section link from 11 to 10. No source defect found. Hugo is still unavailable here, so generated URLs and browser clicks were not independently tested.
+- Rechecked the dense figure/caption pairs 1.1, 9.1 and 11.1 in source against the diagram template and stylesheet: figures retain proportional width and captions are separate live text; the print stylesheet requests no break within figures. The earlier 432-pixel illustration proof and author's rendering report support reading-copy acceptance. Actual print scale, pagination and caption placement are not verified.
+- No manuscript or artwork changes needed. No further editorial task queued: no demonstrated material defect remains. As an optional local acceptance check, click a chapter's forward/back links and a reference/figure link if not already done. Before producing a paperback, proof the actual 6×9 typeset pages, especially these dense figures and captions; this is a separate production stage.
