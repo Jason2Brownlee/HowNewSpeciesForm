@@ -8,3 +8,5 @@ Jon C. Herron and Scott Freeman. *Evolutionary Analysis*, fifth edition, Pearson
 
 ## Interpretation
 Selection against hybridisation can act before fertilisation even after mating. The two examples distinguish a behavioural/pollinator barrier from a postmating barrier. Use the qualitative contrasts in 08/12; no claim to have inspected original methods.
+
+Primary check completed: see matute-2010-gametic, especially fig. 4 and methods p. 2. Later egg counts are assigned by laying window rather than direct paternity measurement; retain the textbook account as an interpretation, not measured offspring identity.

@@ -60,15 +60,19 @@ Upload: None (books inspected; original Noor unavailable).
 - Inspected coyne-2004-speciation, chapter 10, and herron-2014-analysis, chapter 16. Secondary accounts support bounded comparisons and experimental contrasts. For original controls and quantitative outcomes, see lit-reinforcement-primary.
 
 ## lit-reinforcement-primary
-Upload: Daniel R. Matute (2010), Reinforcement of gametic isolation in Drosophila.
+Upload: None (main paper inspected).
+
+- Inspected matute-2010-gametic, pp. 1–11, DOI 10.1371/journal.pbio.1000341. Primary controlled crosses, remating and experimental selection; separate supplements not inspected. No further upload required for the bounded account; Noor and Koopman remain secondary.
 
 ## lit-hybrids
 Upload: Schumer, Rosenthal & Andolfatto (2014), How common is homoploid hybrid speciation?; Hill & Zink (2018), Hybrid speciation in birds, with special reference to Darwin’s finches; Tate et al. (2009), Synthetic polyploids of Tragopogon miscellus and T. mirus; Symonds et al. (2010), Dynamics of polyploid formation in Tragopogon.
 
 - Essential — Molly Schumer, Gil G. Rosenthal and Peter Andolfatto (2014), *How common is homoploid hybrid speciation?* [DOI](https://doi.org/10.1111/evo.12399). Three evidentiary criteria, contrasting cases (including swordtails), table of proposed cases. Apply the criteria to the already-read finch evidence, without presuming the authors evaluated the later paper.
-- Essential counter-reading — Geoffrey E. Hill and Robert M. Zink (2018), *Hybrid speciation in birds, with special reference to Darwin’s finches*. [Repository](https://digitalcommons.unl.edu/natrespapers/1415/); [DOI](https://doi.org/10.1111/jav.01879). Read the direct criticism of Big Bird and assess evidence for persistence, phenotypic plasticity and parental species boundaries against Lamichhaney et al. (2018). Metadata and excerpts inspected in red1; full text still needed. Optional companion: Jente Ottenburghs (2018), *Exploring the hybrid speciation continuum in birds*, [open text](https://pmc.ncbi.nlm.nih.gov/articles/PMC6308868/), §2.7 and discussion.
+- Essential counter-reading — Geoffrey E. Hill and Robert M. Zink (2018), *Hybrid speciation in birds, with special reference to Darwin’s finches*. [Repository](https://digitalcommons.unl.edu/natrespapers/1415/); [DOI](https://doi.org/10.1111/jav.01879). Read the direct criticism of Big Bird and assess evidence for persistence, phenotypic plasticity and parental species boundaries against Lamichhaney et al. (2018). Full supplied text now inspected. Optional companion: Jente Ottenburghs (2018), *Exploring the hybrid speciation continuum in birds*, [open text](https://pmc.ncbi.nlm.nih.gov/articles/PMC6308868/), §2.7 and discussion.
 - Essential — Jennifer A. Tate, V. Vaughan Symonds, Andrew N. Doust, Richard J. A. Buggs, Evgeny Mavrodiev, Lucas C. Majure, Pamela S. Soltis and Douglas E. Soltis (2009), *Synthetic polyploids of Tragopogon miscellus and T. mirus (Asteraceae): 60 Years after Ownbey's discovery*. [DOI](https://doi.org/10.3732/ajb.0800299). Crosses, chromosome doubling, meiosis, seed production and successive generations; distinguish induced doubling from natural establishment.
 - Essential — V. Vaughan Symonds et al. (2010), *Dynamics of polyploid formation in Tragopogon (Asteraceae): recurrent formation, gene flow, and population structure*. [PubMed](https://pubmed.ncbi.nlm.nih.gov/20199558/). Natural populations, parentage, repeated origins and gene flow; examine mate availability and persistence, noting what was not directly followed.
+
+Inspected: schumer-2014-homoploid; hill-2018-finch-critique; tate-2009-polyploids; symonds-2010-dynamics. See topics/hybrids.md. No essential outstanding upload for this batch; optional primary Heliconius studies only if a quantified mating comparison is later needed.
 
 ## lit-branch
 Upload: Dieckmann & Doebeli (2005), Adaptive dynamics as a mathematical tool for studying the ecology of speciation processes; Dieckmann & Doebeli (1999), On the origin of species by sympatric speciation; Bolnick (2004), Can intraspecific competition drive disruptive selection?

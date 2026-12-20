@@ -1,0 +1,6 @@
+# Tate et al. (2009) · Synthetic polyploids
+Jennifer A. Tate, V. Vaughan Symonds, Andrew N. Doust, Richard J. A. Buggs, Evgeny Mavrodiev, Lucas C. Majure, Pamela S. Soltis and Douglas E. Soltis. Synthetic polyploids of Tragopogon miscellus and T. mirus (Asteraceae): 60 years after Ownbey's discovery. American Journal of Botany 96, 979–988. https://doi.org/10.3732/ajb.0800299. Supplied full paper, methods, results, figures and discussion inspected.
+
+- pp. 979–982, fig. 1, tables 2–3: parental combinations and natural chronology; 103 hand-crosses, marker verification of 171 hybrids versus 218 selfed progeny. Colchicine treatment of F1 seedlings, not a witnessed natural doubling event.
+- pp. 983–986, figs. 2–5, table 5: root counts 24, sometimes mosaic roots; preliminary meiosis observations in five synthetic individuals; 18 of 27 hybrid-producing cross lineages reached viable S2 seed, 386 S1 progeny. Pollen size is not pollen fertility. About half of surviving S1 plants set seed.
+- pp. 984–987: third combination generated artificially but not reported in nature; formation opportunity explanation is plausible, untested. No detected triploids in artificial crosses or reported natural populations at that time. No direct field establishment or measured backcross barrier strength. See topics/hybrids.md (09, 12).

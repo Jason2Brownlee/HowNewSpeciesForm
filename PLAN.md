@@ -110,13 +110,13 @@ Extra: M. A. F. Noor (1995), Speciation driven by natural selection in Drosophil
 
 For 08 and 12, check controlled mating comparisons in contact versus isolation, hybrid cost evidence, and alternatives to reinforcement. Add measured outcomes and limitations to work/topics/barriers.md and a source note; distinguish direct evidence from the review's coupling examples.
 
-### [ ] lit-reinforcement-primary · Lit · Medium · Check a primary manipulation of hybrid cost
+### [x] lit-reinforcement-primary · Lit · Medium · Check a primary manipulation of hybrid cost
 
 Extra: Daniel R. Matute (2010), Reinforcement of gametic isolation in Drosophila.
 
 Check original controlled crosses, egg output versus fertilisation and paternity, hybrid cost and experimental selection controls. Add measured outcomes and limitations to work/topics/barriers.md and a primary source note for 08/12. Use the existing book accounts, not the unavailable Noor paper.
 
-### [ ] lit-hybrids · Lit · Medium · Hybrid origins and chromosome change
+### [x] lit-hybrids · Lit · Medium · Hybrid origins and chromosome change
 
 Extra: Selected plant polyploidy study and hybrid speciation review. Reuse the finch notes.
 
