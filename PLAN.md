@@ -224,7 +224,7 @@ Extra: Optional favourite books and edition details. No PDFs by default.
 
 Build content/bibliography.md (weight 90) from works actually cited, including figure sources. Resolve provisional references and check locators and editions. Write content/further-reading.md (weight 91) as a short annotated route through popular books, undergraduate texts, graduate monographs and useful reviews. Explain what to read each for and where to start. Check recommendations against reliable descriptions. Keep recommendations distinct from citations.
 
-### [ ] read · Edit · Medium · Read the book as a computer scientist
+### [x] read · Edit · Medium · Read the book as a computer scientist
 
 Extra: Optional margin notes or reading report.
 

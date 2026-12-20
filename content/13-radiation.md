@@ -4,7 +4,7 @@ weight = 13
 part = "III"
 +++
 
-There is a photograph of one of the Big Bird finches on Daphne Major cracking open a woody fruit to feed its young. We encountered it in [Chapter 1]({{< relref "01-watching.md#survivors" >}}). The bird's unusually large bill was part of its family's distinctive appearance. But a bill is also a tool for making a living.
+Recall the photograph of the Big Bird finch cracking open a woody fruit to feed its young in [Chapter 1]({{< relref "01-watching.md#survivors" >}}). The bird's unusually large bill was part of its family's distinctive appearance. But a bill is also a tool for making a living.
 
 On the same island, the medium ground finch had experienced two striking changes in the direction of selection on its bill. During the drought of 1977, birds with larger bills were favoured. By 2004, when large ground finches were present and competing for food, selection favoured smaller bills in the medium ground finch. The value of a particular bill depends partly on what other birds are doing. [Grant and Grant (2009, pp. 20144–20146)]({{< relref "bibliography.md#grant-2009-contact" >}}).
 
@@ -34,7 +34,7 @@ The researchers constructed a separate family tree using mitochondrial DNA seque
 
 Look at [Figure 13.1](#fig-13-01). In this schematic example, the twig lizard on island A is more closely related to the trunk-ground and crown lizards on its own island than to the twig lizard on island B. Its closest ecological counterpart lives on island B. The two kinds of resemblance tell different stories.
 
-{{< diagram id="13-01" number="13.1" file="13-01-radiations.svg" alt="Two hypothetical island trees have different branching arrangements but each ends in twig, trunk-ground and crown forms. Matching symbols indicate similar habitat use across islands, not closest ancestry." caption="Repeated ecological diversification. The two trees and habitat symbols illustrate the distinction between ancestry and ecological resemblance; they are not actual anole phylogenies. Branch lengths do not represent time. The habitat sketches show perch positions, not measured anatomy." >}}
+{{< diagram id="13-01" number="13.1" file="13-01-radiations.svg" alt="Two hypothetical island trees have different branching arrangements but each ends in twig, trunk-ground and crown forms. Matching symbols indicate similar habitat use across islands, not closest ancestry." caption="Repeated ecological diversification. The two trees and habitat symbols illustrate the distinction between ancestry and ecological resemblance; they are not actual anole evolutionary trees. Branch lengths do not represent time. The habitat sketches show perch positions, not measured anatomy." >}}
 
 The actual comparison was more elaborate. If each of the six ecological forms had arisen just once, five changes between forms would have been sufficient to explain their diversity. On the researchers' preferred DNA tree, reconstruction of ancestral forms required 17 changes. A tree requiring only 16 was also compatible with their statistical tests. The simple explanation of one exclusive ancestral lineage for each form was rejected. Moreover, the four ecological forms shared by all four islands had different branching arrangements on the different islands. [Losos et al. (1998, fig. 1B–C, table 1)]({{< relref "bibliography.md#losos-1998-anoles" >}}).
 

@@ -20,7 +20,7 @@ This is a trade-off: an advantage under one set of conditions comes at the expen
 
 In 1997, Kenneth Filchak and colleagues collected larvae from a single hawthorn tree in East Lansing, Michigan. They divided them among laboratory treatments that differed in temperature before winter and in the duration of winter chilling. They then counted and genetically characterised the adults that emerged.
 
-Consider just two treatments, both followed by 30 weeks of chilling. The researchers distinguished flies carrying different versions of a gene used as a genetic marker, Me. A fly with two copies of one version is labelled 100/100; one with two copies of the other is labelled 80/80. These are inherited differences already present among the hawthorn flies.
+Consider just two treatments, both followed by 30 weeks of chilling. The researchers distinguished flies carrying different versions of a gene used as a genetic marker, Me. A fly with two copies of one version is labelled 100/100; one with two copies of the other is labelled 80/80. These combinations of inherited variants, called genotypes, were already present among the hawthorn flies.
 
 In [Figure 5.1](#fig-05-01), notice how the better-performing type changes when the temperature rises. At 22°C, the estimated proportion surviving to adult emergence was about 40 per cent for 100/100 and 28 per cent for 80/80. At 26°C, the corresponding estimates were about 10 and 24 per cent.
 

@@ -10,13 +10,13 @@ There is something curious about this result. Each species manages perfectly wel
 
 ## Two Harmless Changes {#two-changes}
 
-Imagine an ancestral population with two genes at different positions in its genome. Call the original variants a and b. Their products may be proteins involved in the same cellular process. Every individual in our simplified starting population carries two copies of each original variant: aabb.
+Imagine an ancestral population with two genes at different positions in its genome (its complete genetic material). Call the original variants a and b. Their products may be proteins involved in the same cellular process. Every individual in our simplified starting population carries two copies of each original variant: aabb.
 
 Now separate the population. In one half, a mutation gives rise to variant A. It works in the presence of b. Perhaps it improves some aspect of the process, or perhaps it makes little difference and spreads by chance. After many generations A has replaced a throughout that population. In the other half, a different mutation, B, arises and eventually replaces b. It works in the presence of a.
 
 Neither population has encountered the combination of A and B. Neither has had to pass through a stage of poor survival to reach its present state. Now bring the two populations back together and cross them.
 
-{{< diagram id="08-01" number="8.1" file="08-01-incompatibility.svg" alt="An ancestral aabb population splits into AAbb and aaBB populations, whose cross produces AaBb offspring with a harmful interaction between A and B." caption="The Dobzhansky–Muller model. Each population acquires a compatible substitution independently. In this hypothetical diploid example, one copy of each derived variant is enough for their joint effect to be harmful." >}}
+{{< diagram id="08-01" number="8.1" file="08-01-incompatibility.svg" alt="An ancestral aabb population splits into AAbb and aaBB populations, whose cross produces AaBb offspring with a harmful interaction between A and B." caption="The Dobzhansky–Muller model. Each population acquires a compatible substitution independently. In this hypothetical example, with two copies of each gene, one copy of each derived variant is enough for their joint effect to be harmful." >}}
 
 In [Figure 8.1](#fig-08-01), the offspring inherit A and b from one parent and a and B from the other. Suppose the products of A and B interfere with one another, even when the original variants are also present. The offspring now have a problem that neither of their parents had.
 

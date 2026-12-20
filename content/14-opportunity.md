@@ -6,7 +6,7 @@ part = "III"
 
 Hold a leaf up to the light and look at the network of veins. Between the smallest veins are living cells that need water and light to make sugars. Carbon dioxide enters through tiny pores in the leaf surface, called stomata. When the pores open, water vapour escapes. The leaf must replenish that water if it is to keep working.
 
-A change in the spacing of the veins can alter how much carbon a plant is able to acquire. It may even alter the surroundings in which other plants grow. To appreciate why this matters for the diversity of life, consider first a world in which the surroundings stay much the same.
+How far must water travel from a vein to reach those cells? A change in that distance can affect how much carbon a plant acquires and might even alter the climate of a forest. To see why this matters for diversity, return first to the islands of the anoles.
 
 ## Filling an Island {#filling}
 
@@ -60,4 +60,4 @@ In two contrasting papers published in 2015, researchers disagreed about how str
 
 [Harmon and Harrison (2015, pp. 585–590)]({{< relref "bibliography.md#harmon-2015-unbounded" >}}) questioned whether those patterns established a ceiling. They pointed to the history of the Californian flora: over roughly two centuries more than a thousand naturalised plant species were added while 28 native species were lost. This was an increase through immigration, not evidence of rapid speciation, and further losses could follow. But it challenges the idea that an existing community must immediately be full.
 
-The disagreement concerns the strength and timescale of feedback, not whether the Earth has finite resources. A community may resist additional species under one set of conditions and accommodate them under another. And the conditions can change through the activities of its inhabitants. We have seen how populations can diverge, coexist, lose their distinctness or give rise to further branches. What we still need to understand is how those possibilities play out together, when every new lineage becomes part of the world in which the next one may arise.
+The disagreement concerns the strength and timescale of feedback, not whether the Earth has finite resources. A community may resist additional species under one set of conditions and accommodate them under another. And the conditions can change through the activities of its inhabitants. Every new lineage becomes part of the world in which the next one may arise. On this enormous scale it is easy to lose sight of what a new branch actually represents: generations of individual organisms surviving and reproducing. Return with me to a single bird on a small volcanic island.

@@ -6,7 +6,7 @@ part = "IV"
 
 When Trevor Price took the young brown finch out of his net on Daphne Major in 1981, he was holding a bird that would eventually leave descendants on the island. Nothing about the bird's extraordinary bill could have told him what kind of family it would found.
 
-Its first four fledglings died before they were a year old. Among its later descendants, one branch of the family became absorbed into the resident medium ground finches. Another retained a distinctive song and developed a distinctive combination of bill and body proportions; its members began breeding within the family. The same immigrant contributed to two quite different histories. [Grant and Grant (2014, figs. 13.2–3, pp. 260–263)]({{< relref "bibliography.md#grant-2014-forty" >}}).
+Its first four fledglings died before they were a year old. One later branch of the family blended back into the residents; another began breeding within itself. The same immigrant contributed to two quite different histories. [Grant and Grant (2014, figs. 13.2–3, pp. 260–263)]({{< relref "bibliography.md#grant-2014-forty" >}}).
 
 What would have happened if the two survivors of the drought in the continuing branch had been brothers rather than brother and sister? They might have found mates among the residents, or died without leaving offspring. Even an effective way of recognising one's own kind is of little use when there is no suitable partner of that kind to recognise.
 
@@ -42,6 +42,6 @@ The scale has changed from a family to a radiation, but the questions still matt
 
 ## The Next Branch {#next-branch}
 
-On four of the larger Caribbean islands, anoles have evolved forms adapted to living on narrow twigs. These forms resemble one another in their proportions despite not forming a single exclusive group in the mitochondrial DNA tree. The same sort of perch has repeatedly become the home of a similar sort of animal. Yet not every ecological form occurs on every island. [Losos et al. (1998, fig. 1, table 1)]({{< relref "bibliography.md#losos-1998-anoles" >}}).
+On four of the larger Caribbean islands, the same sort of perch has repeatedly become the home of a similar sort of lizard. Twig specialists resemble one another despite their different ancestry. Yet not every ecological form occurs on every island. [Losos et al. (1998, fig. 1, table 1)]({{< relref "bibliography.md#losos-1998-anoles" >}}).
 
 Imagine watching one of those lizards moving along a twig. Somewhere in the history of its ancestors, differences between lineages arose, along with differences in how they used the vegetation. We can recognise the result on several islands. What we would still love to see is the history in between: when did a difference in the places where two lizards spent their lives become a difference in the descendants they left?
