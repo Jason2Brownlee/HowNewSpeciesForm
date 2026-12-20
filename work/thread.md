@@ -21,3 +21,7 @@ One short entry per chapter. Keep the distinction, figure and handoff that later
 09 — Hybrid ancestry differs from isolation caused by hybridisation; fertile finch relatives and chromosome-doubled goat's-beards illustrate two routes (Fig. 9.1), while access to compatible mates conditions establishment (Fig. 9.2). Handoff: can ecological rarity help a new population persist?
 
 10 — Rarity can reverse relative feeding returns and maintain two existing strategies (Fig. 10.1); density manipulation supports competition contributing to disruption, not direct mutual invasion. Coexistence, character displacement and reproductive isolation differ. Handoff: can a single strategy become invasible by nearby alternatives?
+
+11 — Convergence to one trait need not imply resistance to invasion; calculated resident-dependent fitness snapshots show disruption, coexistence and further divergence, or stabilisation with broader competition (Fig. 11.1). Sexual mixing and mate search can prevent isolation. Handoff: can established splits be undone?
+
+12 — Temporal shape and genetic evidence support Enos fusion without establishing its cause (Fig. 12.1); a persistent toad boundary (Fig. 12.2) and experimental reinforcement distinguish continued exchange from strengthening barriers. Handoff: diversification across a whole lineage.

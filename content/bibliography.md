@@ -35,6 +35,10 @@ Kevin de Queiroz. 2007. “Species Concepts and Species Delimitation.” *System
 
 Ulf Dieckmann and Michael Doebeli. 1999. “On the origin of species by sympatric speciation.” *Nature* 400, 354–357. [DOI](https://doi.org/10.1038/22521)
 
+## Doebeli and Dieckmann (2005) {#doebeli-2005-adaptive}
+
+Michael Doebeli and Ulf Dieckmann. 2005. “Adaptive dynamics as a mathematical tool for studying the ecology of speciation processes.” *Journal of Evolutionary Biology* 18, 1194–1200. [DOI](https://doi.org/10.1111/j.1420-9101.2005.00912.x)
+
 ## Feder et al. (1994) {#feder-1994-fidelity}
 
 J. L. Feder, S. B. Opp, B. Wlazlo, K. Reynolds, W. Go and S. Spisak. 1994. “Host fidelity is an effective premating barrier between sympatric races of the apple maggot fly.” *Proceedings of the National Academy of Sciences* 91, 7990–7994. [DOI](https://doi.org/10.1073/pnas.91.17.7990)
@@ -86,3 +90,7 @@ Jennifer A. Tate, V. Vaughan Symonds, Andrew N. Doust, Richard J. A. Buggs, Evge
 ## Taylor et al. (2006) {#taylor-2006-enos}
 
 E. B. Taylor, J. W. Boughman, M. Groenenboom, M. Sniatynski, D. Schluter and J. L. Gow. 2006. “Speciation in reverse: morphological and genetic evidence of the collapse of a three-spined stickleback (Gasterosteus aculeatus) species pair.” *Molecular Ecology* 15, 343–355. [DOI](https://doi.org/10.1111/j.1365-294X.2005.02794.x)
+
+## Yanchukov et al. (2006) {#yanchukov-2006-bombina}
+
+Alexey Yanchukov, Sebastian Hofman, Jacek M. Szymura, Sergey V. Mezhzherin, Sviatoslav Y. Morozov-Leonov, Nicholas H. Barton and Beate Nürnberger. 2006. “Hybridization of Bombina bombina and B. variegata (Anura, Discoglossidae) at a sharp ecotone in western Ukraine: comparisons across transects and over time.” *Evolution* 60, 583–600. [DOI](https://doi.org/10.1554/04-739.1)

@@ -172,13 +172,13 @@ Extra: None.
 
 10-rarity. Follow two feeding strategies as one becomes common. Draw the changing return to each. Show when competition maintains alternatives and when one disappears. Distinguish coexistence, character displacement and reproductive isolation.
 
-### [ ] ch11 · Chapter · High · Evolutionary Branching
+### [x] ch11 · Chapter · High · Evolutionary Branching
 
 Extra: The relevant model pages if the working note omits an assumption or a figure needs checking.
 
 11-branching. Explain how a population can approach a trait value at which nearby alternatives gain an advantage. Draw successive snapshots with clearly defined axes. Change one assumption to prevent branching. Ask what happens when unlike individuals mate. Keep the distinction between strategies and species explicit.
 
-### [ ] ch12 · Chapter · Medium · When Species Merge
+### [x] ch12 · Chapter · Medium · When Species Merge
 
 Extra: None.
 
