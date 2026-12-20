@@ -1,4 +1,4 @@
-baseURL = 'https://example.org/'
+baseURL = 'https://jasonbrownlee.me/HowNewSpeciesForm/'
 languageCode = 'en-AU'
 title = 'How New Species Form'
 disableKinds = ['taxonomy', 'term', 'RSS', 'sitemap']

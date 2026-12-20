@@ -250,7 +250,7 @@ Extra: Mayr, *Systematics and the Origin of Species* (1942), species concept and
 
 Use work/reviews/illustrations-publication.md as the bounded candidate list. Verify the four source checks, add only useful citations and precise locators to 02, 04/06, 08, 12 and 13 with corresponding bibliography entries and concise source notes. Check the peripatric distinction as a form of allopatric separation, not a separate mechanism. Add a concise annotated selection of the four verified specialist books (Nosil, Gavrilets, Schluter, Peichel et al. including all five editors) to further reading; optional historical and cross-taxon readings only if they earn their place. Reuse existing evidence; no general literature search or chapter rewrite. If an original is unavailable, do not repeatedly request it; retain existing supported wording and identify the access limit.
 
-### [ ] publication-front · Backmatter · Medium · Preface and publication metadata
+### [x] publication-front · Backmatter · Medium · Preface and publication metadata
 
 Extra: Your preface notes (rough points are fine), desired credited author name, copyright holder/year, any acknowledgements, subtitle/imprint/ISBN if already decided; no need to invent or acquire ISBNs now.
 
