@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="430" viewBox="0 0 720 430">
+<title>Signal and preference associations</title>
+<rect width="720" height="430" fill="white"/>
+<g font-family="Arial, sans-serif" font-size="23" fill="#202020" text-anchor="middle">
+<text x="360" y="30">Signal variant / preference variant</text>
+<text x="360" y="68">Initially associated</text>
+<text x="360" y="182">Mixed mating and recombination</text>
+<text x="360" y="208">can create new combinations</text>
+<text x="360" y="347">Mating within signal groups limits exchange</text>
+<text x="360" y="377">and can maintain the matched combinations.</text>
+<text x="360" y="416" font-size="20">Schematic · variants, not whole genotypes</text>
+</g>
+<g fill="#ededed" stroke="#202020" stroke-width="3">
+<rect x="120" y="88" width="130" height="52" rx="8"/><rect x="470" y="88" width="130" height="52" rx="8"/>
+<rect x="45" y="253" width="120" height="52" rx="8"/><rect x="215" y="253" width="120" height="52" rx="8" fill="white" stroke-dasharray="7 5"/><rect x="385" y="253" width="120" height="52" rx="8" fill="white" stroke-dasharray="7 5"/><rect x="555" y="253" width="120" height="52" rx="8"/>
+<path d="M250 114H470 M360 114V151 M352 143L360 151 368 143 M360 216V232H105V253 M360 232H615V253 M275 232V253 M445 232V253 M97 245L105 253 113 245 M267 245L275 253 283 245 M437 245L445 253 453 245 M607 245L615 253 623 245" fill="none"/>
+</g>
+<g font-family="Arial, sans-serif" font-size="23" fill="#202020" text-anchor="middle"><text x="185" y="124">A / A</text><text x="535" y="124">B / B</text><text x="105" y="289">A / A</text><text x="275" y="289">A / B</text><text x="445" y="289">B / A</text><text x="615" y="289">B / B</text></g>
+</svg>

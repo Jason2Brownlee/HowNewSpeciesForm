@@ -122,7 +122,7 @@ Extra: Selected plant polyploidy study and hybrid speciation review. Reuse the f
 
 Prepare work/topics/hybrids.md for 09 and 12. Compare hybrid ancestry, a barrier caused by hybridisation, and chromosome doubling. Check fertility, access to mates and evidence for persistence. Identify a case that tests the distinction.
 
-### [ ] ch07 · Chapter · Medium · Choosing a Mate
+### [x] ch07 · Chapter · Medium · Choosing a Mate
 
 Extra: None.
 

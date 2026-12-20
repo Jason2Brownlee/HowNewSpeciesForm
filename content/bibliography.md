@@ -3,6 +3,10 @@ title = "Bibliography"
 weight = 90
 +++
 
+## Boughman (2001) {#boughman-2001-sensory}
+
+Janette W. Boughman. 2001. “Divergent sexual selection enhances reproductive isolation in sticklebacks.” *Nature* 411, 944–948. [DOI](https://doi.org/10.1038/35082064)
+
 ## Cahill et al. (2013) {#cahill-2013-bears}
 
 James A. Cahill et al. 2013. “Genomic Evidence for Island Population Conversion Resolves Conflicting Theories of Polar Bear Evolution.” *PLOS Genetics* 9, e1003345. [DOI](https://doi.org/10.1371/journal.pgen.1003345)
