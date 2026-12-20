@@ -29,7 +29,7 @@ James A. Cahill et al. 2013. “Genomic Evidence for Island Population Conversio
 
 ## Clark, Choi and Douglas (2018) {#clark-2018-biology}
 
-Mary Ann Clark, Jung Choi and Matthew Douglas. 2018. *Biology 2e*. OpenStax, Rice University. [Publisher](https://openstax.org/details/books/biology-2e)
+Mary Ann Clark, Jung Choi and Matthew Douglas. 2018. *Biology 2e*. OpenStax, Rice University. Originally published 2018; section locators refer to the supplied 2026 PDF revision. [Publisher](https://openstax.org/details/books/biology-2e)
 
 ## De Queiroz (2007) {#de-queiroz-2007-species}
 
@@ -69,7 +69,7 @@ Peter R. Grant and B. Rosemary Grant. 2009. “The secondary contact phase of al
 
 ## Grant and Grant (2014) {#grant-2014-forty}
 
-Peter R. Grant and B. Rosemary Grant. 2014. *40 Years of Evolution: Darwin’s Finches on Daphne Major Island*. Princeton University Press. ISBN 9780691160467.
+Peter R. Grant and B. Rosemary Grant. 2014. *40 Years of Evolution: Darwin’s Finches on Daphne Major Island*. Princeton University Press. Original 2014 edition (not the revised 2024 edition). ISBN 9780691160467.
 
 ## Harmon and Harrison (2015) {#harmon-2015-unbounded}
 
@@ -101,7 +101,7 @@ Daniel R. Matute. 2010. “Reinforcement of Gametic Isolation in Drosophila.” 
 
 ## Moen and Morlon (2014) {#moen-2014-slowdown}
 
-D. Moen and H. Morlon. 2014. “Why does diversification slow down?” *Trends in Ecology & Evolution*. [DOI](https://doi.org/10.1016/j.tree.2014.01.010)
+D. Moen and H. Morlon. 2014. “Why does diversification slow down?” *Trends in Ecology & Evolution* 29, 190–197. [DOI](https://doi.org/10.1016/j.tree.2014.01.010)
 
 ## Rabosky and Hurlbert (2015) {#rabosky-2015-limits}
 
@@ -110,6 +110,10 @@ D. L. Rabosky and A. H. Hurlbert. 2015. “Species richness at continental scale
 ## Schumer, Rosenthal and Andolfatto (2014) {#schumer-2014-homoploid}
 
 Molly Schumer, Gil G. Rosenthal and Peter Andolfatto. 2014. “How common is homoploid hybrid speciation?” *Evolution* 68, 1553–1560. [DOI](https://doi.org/10.1111/evo.12399)
+
+## Shapiro et al. (2012) {#shapiro-2012-bacteria}
+
+B. Jesse Shapiro, Jonathan Friedman, Otto X. Cordero, Sarah P. Preheim, Sonia C. Timberlake, Gitta Szabó, Martin F. Polz and Eric J. Alm. 2012. “Population genomics of early events in the ecological differentiation of bacteria.” *Science* 336, 48–51. [DOI](https://doi.org/10.1126/science.1218198)
 
 ## Symonds, Soltis and Soltis (2010) {#symonds-2010-dynamics}
 

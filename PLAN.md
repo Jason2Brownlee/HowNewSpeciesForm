@@ -210,7 +210,7 @@ Extra: None. Optional end-to-end reader notes.
 
 15-synthesis. Come back to the stranger on Daphne Major. Give the reader a small set of questions for an unfamiliar population. Compare the finch lineage with one stalled or reversed split and one radiation. Draw a branching set of possible histories including coexistence without speciation. Close with a biological observation that still invites explanation.
 
-### [ ] red4 · Review · High · What falls outside the account?
+### [x] red4 · Review · High · What falls outside the account?
 
 Extra: None unless a new generalisation needs a source. Optional notes.
 
@@ -218,7 +218,7 @@ Review 15 against the opening, part reviews and the chapters it generalises. Fin
 
 ## Preparing the reading copy
 
-### [ ] references · Backmatter · Medium · Bibliography and further reading
+### [x] references · Backmatter · Medium · Bibliography and further reading
 
 Extra: Optional favourite books and edition details. No PDFs by default.
 
