@@ -19,6 +19,10 @@ Kevin de Queiroz. 2007. “Species Concepts and Species Delimitation.” *System
 
 J. L. Feder, S. B. Opp, B. Wlazlo, K. Reynolds, W. Go and S. Spisak. 1994. “Host fidelity is an effective premating barrier between sympatric races of the apple maggot fly.” *Proceedings of the National Academy of Sciences* 91, 7990–7994. [DOI](https://doi.org/10.1073/pnas.91.17.7990)
 
+## Feder et al. (2003) {#feder-2003-rhagoletis}
+
+J. L. Feder, S. H. Berlocher, J. B. Roethele, H. Dambroski, J. J. Smith, W. L. Perry, V. Gavrilovic, K. E. Filchak, J. Rull and M. Aluja. 2003. “Allopatric genetic origins for sympatric host-plant shifts and race formation in Rhagoletis.” *Proceedings of the National Academy of Sciences* 100, 10314–10319. [DOI](https://doi.org/10.1073/pnas.1730757100)
+
 ## Filchak, Roethele and Feder (2000) {#filchak-2000-selection}
 
 K. E. Filchak, J. B. Roethele and J. L. Feder. 2000. “Natural selection and sympatric divergence in the apple maggot Rhagoletis pomonella.” *Nature* 407, 739–742. [DOI](https://doi.org/10.1038/35037578)

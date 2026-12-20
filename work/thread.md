@@ -11,3 +11,5 @@ One short entry per chapter. Keep the distinction, figure and handoff that later
 04 — Geographic isolation removes exchange, not the causes of divergence; initial sampling, drift, selection and elapsed time do not determine reproductive isolation at reunion. Fig. 4.1 replays fusion, persistent differentiation with exchange, and little exchange. Handoff: can different ways of feeding create barriers without geography?
 
 05 — A host changes the seasonal environment as well as food; a measured survival trade-off (Fig. 5.1) can reduce exchange through host-associated encounters or descendant survival, but selection alone need not split a lineage. Handoff: test movement and encounters between neighbouring trees.
+
+06 — Geographic overlap is not encounter overlap; host fidelity and seasonal timing restrict mating opportunities without eliminating exchange, and older geographic history may supply variants for a recent local split. Fig. 6.1 shows schematic emergence and host visits. Handoff: distinguish encountering mates from choosing among them.

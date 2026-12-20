@@ -92,7 +92,7 @@ Extra: None.
 
 05-ecology. Start at the feeding site. Show how a trade-off could favour different specialists. Follow the steps needed for a feeding difference to affect who leaves offspring with whom. Use one measured comparison and label the model assumptions.
 
-### [ ] ch06 · Chapter · Medium · Splitting Within Reach
+### [x] ch06 · Chapter · Medium · Splitting Within Reach
 
 Extra: None.
 
