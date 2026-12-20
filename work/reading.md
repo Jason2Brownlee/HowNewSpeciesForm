@@ -54,6 +54,14 @@ Upload: Janette W. Boughman (2001), Divergent sexual selection enhances reproduc
 
 Inspected all three supplied main articles: boughman-2001-sensory, brideau-2006-incompatibility, butlin-2018-coupling. Brideau supplement not needed for narrowed claim. Outstanding: direct classical reinforcement evidence; see follow-up lit-reinforcement.
 
+## lit-reinforcement
+Upload: None (books inspected; original Noor unavailable).
+
+- Inspected coyne-2004-speciation, chapter 10, and herron-2014-analysis, chapter 16. Secondary accounts support bounded comparisons and experimental contrasts. For original controls and quantitative outcomes, see lit-reinforcement-primary.
+
+## lit-reinforcement-primary
+Upload: Daniel R. Matute (2010), Reinforcement of gametic isolation in Drosophila.
+
 ## lit-hybrids
 Upload: Schumer, Rosenthal & Andolfatto (2014), How common is homoploid hybrid speciation?; Hill & Zink (2018), Hybrid speciation in birds, with special reference to Darwin’s finches; Tate et al. (2009), Synthetic polyploids of Tragopogon miscellus and T. mirus; Symonds et al. (2010), Dynamics of polyploid formation in Tragopogon.
 

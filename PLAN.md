@@ -104,11 +104,17 @@ Extra: Selected mate-choice experiment, barrier coupling review and genetics exa
 
 Prepare work/topics/barriers.md for 07–08 and 12. Look for tests separating preference from opportunity, a worked genetic incompatibility, and contrasting evidence on reinforcement and coupling. Record how each barrier was measured.
 
-### [ ] lit-reinforcement · Lit · Medium · Test reinforcement rather than infer it from overlap
+### [x] lit-reinforcement · Lit · Medium · Test reinforcement rather than infer it from overlap
 
 Extra: M. A. F. Noor (1995), Speciation driven by natural selection in Drosophila (Nature 375, 674–675); or a full primary experimental study testing reinforcement in Drosophila pseudoobscura/persimilis. 
 
 For 08 and 12, check controlled mating comparisons in contact versus isolation, hybrid cost evidence, and alternatives to reinforcement. Add measured outcomes and limitations to work/topics/barriers.md and a source note; distinguish direct evidence from the review's coupling examples.
+
+### [ ] lit-reinforcement-primary · Lit · Medium · Check a primary manipulation of hybrid cost
+
+Extra: Daniel R. Matute (2010), Reinforcement of gametic isolation in Drosophila.
+
+Check original controlled crosses, egg output versus fertilisation and paternity, hybrid cost and experimental selection controls. Add measured outcomes and limitations to work/topics/barriers.md and a primary source note for 08/12. Use the existing book accounts, not the unavailable Noor paper.
 
 ### [ ] lit-hybrids · Lit · Medium · Hybrid origins and chromosome change
 
