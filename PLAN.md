@@ -154,11 +154,17 @@ Extra: Selected adaptive dynamics introduction and original branching model, wit
 
 Prepare work/topics/branching.md for 10–11. Extract a minimal example with explicit assumptions. Explain invasion when rare, convergence and disruptive selection separately. Compare asexual and sexual populations. Find a parameter or biological condition that changes the outcome. Mark the boundary between a model result and a field observation.
 
-### [ ] lit-radiation · Lit · Medium · Reversal, radiation and opportunity
+### [x] lit-radiation · Lit · Medium · Reversal, radiation and opportunity
 
 Extra: Selected Enos Lake study, radiation synthesis and comparative case. Reuse previous field notes.
 
 Prepare work/topics/radiation.md for 12–15. Establish the time series for a collapse, evidence for shared ancestry and ecological diversification in a radiation, and a contrast bearing on limits. Distinguish evidence about tempo from evidence about cause. Flag any need for a separate innovation or niche construction paper.
+
+### [ ] lit-innovation · Lit · Medium · An innovation changes the resource economy
+
+Extra: Boyce et al. (2009), Angiosperm leaf vein evolution was physiologically and environmentally transformative.
+
+For 14, check the measured trait, fossil chronology, functional link to water and carbon exchange, and the boundary between measured physiology and hypothesised downstream ecological diversification. Add a source note and a short extension to work/topics/radiation.md. If unavailable, narrow the claim or find an open primary substitute; do not repeat the limits debate.
 
 ### [ ] ch10 · Chapter · Medium · When Being Rare Helps
 

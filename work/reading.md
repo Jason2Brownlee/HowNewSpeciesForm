@@ -90,3 +90,10 @@ Upload: Losos et al. (1998), Contingency and determinism in replicated adaptive 
 - Essential — Gary A. Wellborn and R. Brian Langerhans (2015), *Ecological opportunity and the adaptive diversification of lineages*. [Open full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC4298445/). Niche availability/discordance, stages of diversification, sources of ecological opportunity and Fig. 5. Identify a candidate innovation or environmental modification needing primary confirmation before chapter 14.
 - Essential — Daniel L. Rabosky (2009), *Ecological limits and diversification rate: alternative paradigms to explain the variation in species richness among clades and regions*. [PubMed](https://pubmed.ncbi.nlm.nih.gov/19558515/). Compare bounded and unbounded diversification assumptions and implications for extinction inference. Do not infer a fixed ceiling from a tree alone; check sampling limitations during Lit.
 - Reuse — Taylor et al. 2006: verify the time series and separate evidence of merger from hypothesised causes; finch and stickleback notes supply contrast. If the opportunity review lacks a documented innovation or niche-construction example, queue a narrow primary-paper search during this batch, not a speculative chapter claim.
+
+Inspected: losos-1998-anoles, wellborn-2015-opportunity, rabosky-2015-limits, harmon-2015-unbounded, moen-2014-slowdown. Reused taylor-2006-enos source note (original inspected in lit-space). The paired 2015 debate and Moen & Morlon substitute for inaccessible Rabosky 2009; no need to acquire it. Synthesis: work/topics/radiation.md. Remaining primary evidence for 14: leaf hydraulic innovation, queued as lit-innovation; avoid claiming that downstream diversification was directly measured by the innovation study.
+
+## lit-innovation
+Upload: Boyce et al. (2009), Angiosperm leaf vein evolution was physiologically and environmentally transformative.
+
+Check vein density, hydraulic/photosynthetic implications, fossil chronology, and whether the study measures downstream diversification or only proposes it. If inaccessible, use the existing review's bounded example or find an open primary substitute.

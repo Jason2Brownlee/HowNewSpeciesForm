@@ -1,0 +1,40 @@
+# Reversal, radiation and opportunity · 12–15
+
+## 12 · A split can disappear
+
+Reuse taylor-2006-enos (pp. 345–353, figs. 3–6, tables 1–4; original paper inspected during lit-space). The chronology and alternative explanations are in space.md. For the chapter diagram, use separate rows for morphology and genetic clustering:
+
+| Year | Shape groups (fish measured) | Genetic groups (fish genotyped) |
+|---|---|---|
+| 1977 | 2 (198) | unavailable |
+| 1988 | 2 (182) | unavailable |
+| 1994 | no comparable analysis | 2 (74 selected parental-looking fish) |
+| 1997 | 1 (103) | 1 (96) |
+| 2000 | 1 (151 adults) | 1 (250) |
+| 2002 | 1 (253) | 1 (111) |
+
+The later fish have intermediate ancestry at five microsatellites, often benthic-biased. A change in shape alone could be environmental; the genetic evidence favours fusion rather than extinction of one form alone. Neither exact hybrid mating rates nor the date of onset is resolved. Crayfish establishment in the early 1990s preceded the change; vegetation, prey, nesting and visibility are possible pathways, not tested causal links. Do not imply a geographical reunion or a reversal of each original barrier. Contrast Stryi toads (space.md), controlled reinforcement (barriers.md) and the Big Bird pedigree (finches.md). These are different outcomes, not successive stages of a universal process.
+
+## 13 · Repeated radiation: similar ways of living, different family trees
+
+On four Greater Antillean islands (Cuba, Hispaniola, Jamaica, Puerto Rico), anoles use different structural habitats: twigs, trunks, ground near trunks, crowns, grass/bush, and large crown-dwellers. Losos et al. measured six morphological characteristics in adult males of 46 species (usually 10–15 individuals per species). Species assigned to the same habitat class cluster by morphology even across islands. A separate mitochondrial DNA tree (55 species including two outgroups) rejects a single exclusive ancestry for each ecomorph class. Five transitions would suffice if each class arose once; the preferred reconstruction requires 17, though alternative trees with 16 are not rejected. Jamaica lacks two classes and Puerto Rico one. The four shared classes have different branching topologies on each island. (losos-1998-anoles pp. 2116–2118, fig. 1, table 1, notes 12–21.)
+
+Observation: recurring combinations of body form and habitat. Inference: related lizards have independently evolved similar ecological forms; shared ancestry and convergence are not contradictory. The shape groups are not species counts. The tree is not time-calibrated here, so neither an early burst nor the rate of speciation is measured. Competition and habitat adaptation are plausible explanations, not experimentally isolated causes in this paper. Other anoles lie outside the six classes, arguing against a rigid developmental restriction to those forms. Different routes can lead to similar ecological outcomes. Do not claim every speciation event was driven by a new niche or each island was independently founded exactly once.
+
+Diagram: two islands with trunk-ground, twig, crown and trunk-crown silhouettes, linked to two schematic trees with different branch arrangements. Label as schematic unless using actual fig. 1C topology; compare habitat similarity with relatedness. No time axis for this tree. For finches, reuse finches.md; the Big Bird event is one branch, not a reconstruction of the entire finch radiation. Hybrid ancestry also cautions against treating every lineage as a strictly branching tree.
+
+## 14 · Opportunity is a relationship, not an empty slot
+
+Wellborn & Langerhans distinguish whether a new form can persist (niche availability) from whether the conditions favour diversification (niche discordance). Imagine a colonist entering a lake: it might survive without needing to change, fail to survive despite strong selection, or survive and encounter distinct feeding conditions favouring different forms. Only the last combination supplies both ingredients in their framework. Spatial and temporal distribution of selection, inherited variation, dispersal and the evolution of isolation affect the response. Their fig. 3 shows reversible stages: broader variation, ecotypes, reproductive isolation, further diversification. It is a conceptual framework, not a compulsory trajectory (wellborn-2015-opportunity pp. 177–181, boxes 1–2, figs. 1–3; pp. 188–189, box 4).
+
+An innovation may change which resources can be exploited; environmental modification may change what other organisms can do. For example the review describes Pseudomonas fluorescens in static broth evolving a surface-mat form alongside broth and bottom forms (p. 181, citing Rainey & Travisano 1998). The mat accesses oxygen and changes the local setting; the review alone does not establish whether that modification enables a subsequent lineage. For a documented example of changing the resource economy, Rabosky & Hurlbert p. 577 cite angiosperm leaf hydraulics and photosynthetic capacity; the proposed downstream diversification remains an inference. Queue a targeted primary study of the leaf innovation, not a broad search for proof of unlimited diversity.
+
+## 14 · A slowdown is not a ceiling
+
+The alternative uploads improve the contrast over relying on Rabosky 2009 alone. Two opposing 2015 debate papers agree that a molecular tree alone is a weak test, but disagree about the significance of large-scale patterns.
+
+- rabosky-2015-limits pp. 573–578, figs. 1–3: if resources constrain total abundance, more species may mean smaller populations and greater extinction risk; alternatively speciation can decrease. A stable mean emerges if rates cross with restoring feedback. This is a model, not a fixed inventory of niches. Area/productivity correlations across 32 vertebrate bioregions (fig. 2: R² 0.40 for area, 0.59 for contemporary total productivity), fossil recoveries and intervals of relative stability motivate the hypothesis. Innovation or environmental change can shift the equilibrium. Their simulation (fig. 3) shows turnover can erase the early-burst signal even at equilibrium.
+- harmon-2015-unbounded pp. 585–590: fossil curves are variable, and correlates of richness need not be causes of a ceiling. California gained over 1,000 naturalised plant species and lost 28 native species over roughly two centuries (secondary account of Sax et al. 2002); a meta-analysis of 62 seed-addition studies found increased local plant richness even without disturbance. These challenge immediate saturation, not proof of indefinitely rising continental speciation; immigration and speciation differ, and extinction can lag. The opponents differ in timescale and standard of evidence, not whether resources are finite.
+- moen-2014-slowdown pp. 1–6 of supplied proof, fig. 2 and box 2: geography can subdivide ranges until fewer barriers intersect them; an environmental pulse can end; extinction can rise as conditions change; unfinished recent species or missing taxa can remove recent branches from the reconstructed tree. Even diversity-dependent slowing need not reach zero net diversification. On Jamaica and Puerto Rico some anole ecomorphs remain absent despite inferred slowdowns; smaller islands may not support all classes, and geographic subdivisions may matter (p. 4). A contrast within the radiation, not a disproof of all ecological limits.
+
+Diagram: three panels with similar apparent slowdown in surviving lineages, but separate underlying histories: births fall with richness; extinction rises with environmental change; recent branches omitted. Label true richness versus reconstructed surviving ancestry and speciation versus net diversification. To distinguish these, seek ecological traits and performance, range size/overlap, dated environmental events, fossils recording extinct lineages and sampling completeness. A plateau in richness is not itself evidence of feedback; a falling per-lineage rate may still yield increasing richness. For 15, return to persistence, divergence, exchange and changing opportunities as questions, not a single progression.
