@@ -15,3 +15,5 @@ One short entry per chapter. Keep the distinction, figure and handoff that later
 06 — Geographic overlap is not encounter overlap; host fidelity and seasonal timing restrict mating opportunities without eliminating exchange, and older geographic history may supply variants for a recent local split. Fig. 6.1 shows schematic emergence and host visits. Handoff: distinguish encountering mates from choosing among them.
 
 07 — Encounter opportunity differs from mate response; learned cues and genetic traits can travel separately, and signal–preference associations can persist or dissolve (Fig. 7.1). Handoff: incompatibility after mating.
+
+08 — Compatible substitutions can interact harmfully in hybrids (Fig. 8.1); successive barriers restrict exchange, and selection against costly crosses may strengthen isolation without establishing that reinforcement occurred in nature. Handoff: hybrid ancestry as a route to a new lineage.

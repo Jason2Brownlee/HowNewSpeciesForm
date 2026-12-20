@@ -128,7 +128,7 @@ Extra: None.
 
 07-choice. Return to song or use a controlled choice experiment. Separate who meets from who chooses whom. Compare learned and inherited cues where supported. Show how a preference and a signal can become associated, or come apart.
 
-### [ ] ch08 · Chapter · Medium · Becoming Incompatible
+### [x] ch08 · Chapter · Medium · Becoming Incompatible
 
 Extra: None.
 

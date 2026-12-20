@@ -7,6 +7,14 @@ weight = 90
 
 Janette W. Boughman. 2001. “Divergent sexual selection enhances reproductive isolation in sticklebacks.” *Nature* 411, 944–948. [DOI](https://doi.org/10.1038/35082064)
 
+## Brideau et al. (2006) {#brideau-2006-incompatibility}
+
+Nicholas J. Brideau, Heather A. Flores, Jun Wang, Shamoni Maheshwari, Xu Wang and Daniel A. Barbash. 2006. “Two Dobzhansky-Muller genes interact to cause hybrid lethality in Drosophila.” *Science* 314, 1292–1295. [DOI](https://doi.org/10.1126/science.1133953)
+
+## Butlin and Smadja (2018) {#butlin-2018-coupling}
+
+Roger K. Butlin and Carole M. Smadja. 2018. “Coupling, Reinforcement, and Speciation.” *American Naturalist* 191, 155–172. [DOI](https://doi.org/10.1086/695136)
+
 ## Cahill et al. (2013) {#cahill-2013-bears}
 
 James A. Cahill et al. 2013. “Genomic Evidence for Island Population Conversion Resolves Conflicting Theories of Polar Bear Evolution.” *PLOS Genetics* 9, e1003345. [DOI](https://doi.org/10.1371/journal.pgen.1003345)
@@ -50,6 +58,10 @@ Geoffrey E. Hill and Robert M. Zink. 2018. “Hybrid speciation in birds, with s
 ## Lamichhaney et al. (2018) {#lamichhaney-2018-hybrid}
 
 Sangeet Lamichhaney, Fan Han, Matthew T. Webster, Leif Andersson, B. Rosemary Grant and Peter R. Grant. 2018. “Rapid hybrid speciation in Darwin’s finches.” *Science* 359, 224–228. [DOI](https://doi.org/10.1126/science.aao4593)
+
+## Matute (2010) {#matute-2010-gametic}
+
+Daniel R. Matute. 2010. “Reinforcement of Gametic Isolation in Drosophila.” *PLOS Biology* 8, e1000341. [DOI](https://doi.org/10.1371/journal.pbio.1000341)
 
 ## Taylor et al. (2006) {#taylor-2006-enos}
 
