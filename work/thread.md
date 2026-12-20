@@ -25,3 +25,5 @@ One short entry per chapter. Keep the distinction, figure and handoff that later
 11 — Convergence to one trait need not imply resistance to invasion; calculated resident-dependent fitness snapshots show disruption, coexistence and further divergence, or stabilisation with broader competition (Fig. 11.1). Sexual mixing and mate search can prevent isolation. Handoff: can established splits be undone?
 
 12 — Temporal shape and genetic evidence support Enos fusion without establishing its cause (Fig. 12.1); a persistent toad boundary (Fig. 12.2) and experimental reinforcement distinguish continued exchange from strengthening barriers. Handoff: diversification across a whole lineage.
+
+13 — Repeated ecological forms need not share exclusive ancestry (Fig. 13.1); anole morphology and DNA comparisons support convergence, while finch observations distinguish individual mechanisms from radiation history. Handoff: whether opportunities are finite or generated.

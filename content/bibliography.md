@@ -71,6 +71,10 @@ Geoffrey E. Hill and Robert M. Zink. 2018. “Hybrid speciation in birds, with s
 
 Sangeet Lamichhaney, Fan Han, Matthew T. Webster, Leif Andersson, B. Rosemary Grant and Peter R. Grant. 2018. “Rapid hybrid speciation in Darwin’s finches.” *Science* 359, 224–228. [DOI](https://doi.org/10.1126/science.aao4593)
 
+## Losos et al. (1998) {#losos-1998-anoles}
+
+Jonathan B. Losos, Todd R. Jackman, Allan Larson, Kevin de Queiroz and Lourdes Rodríguez-Schettino. 1998. “Contingency and determinism in replicated adaptive radiations of island lizards.” *Science* 279, 2115–2118. [DOI](https://doi.org/10.1126/science.279.5359.2115)
+
 ## Matute (2010) {#matute-2010-gametic}
 
 Daniel R. Matute. 2010. “Reinforcement of Gametic Isolation in Drosophila.” *PLOS Biology* 8, e1000341. [DOI](https://doi.org/10.1371/journal.pbio.1000341)

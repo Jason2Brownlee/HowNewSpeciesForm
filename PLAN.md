@@ -184,7 +184,7 @@ Extra: None.
 
 12-merging. Begin with what changed in Enos Lake or another documented reversal. Compare fusion, a persistent hybrid zone and reinforcement after contact. Separate the evidence for collapse from proposed causes. Revisit the reunion in 04.
 
-### [ ] ch13 · Chapter · Medium · Adaptive Radiation
+### [x] ch13 · Chapter · Medium · Adaptive Radiation
 
 Extra: None.
 
