@@ -20,7 +20,7 @@ Neither population has encountered the combination of A and B. Neither has had t
 
 In [Figure 8.1](#fig-08-01), the offspring inherit A and b from one parent and a and B from the other. Suppose the products of A and B interfere with one another, even when the original variants are also present. The offspring now have a problem that neither of their parents had.
 
-This is the simplest version of a *Dobzhansky–Muller incompatibility*, named after two geneticists who developed the idea. The harmful property belongs to a combination of variants, rather than to either variant in every genetic background. Our assumption about one copy of each matters. If the harmful interaction requires two copies of a derived variant, the first-generation hybrids might be healthy and fertile. Only when they breed and their variants segregate into new combinations might the incompatibility become apparent.
+This is the simplest version of a *Dobzhansky–Muller incompatibility*, named after two geneticists who developed the idea. The harmful property belongs to a combination of variants, rather than to either variant in every genetic background. Our assumption about one copy of each matters. If the harmful interaction requires two copies of a derived variant, the first-generation hybrids might be healthy and fertile. For instance, if the harmful interaction requires AA together with at least one B, AaBb offspring would escape it. In a cross between two such hybrids, assuming independent assortment and ordinary inheritance, three out of sixteen offspring would be expected to carry the harmful combination.
 
 Selection within each isolated population has no opportunity to test the combination that will arise upon reunion. Nor does it need to favour reproductive isolation for isolation to evolve.
 
@@ -44,7 +44,7 @@ If the mating signal instead divides each population into two signal groups, it 
 
 ## Avoiding a Costly Cross {#reinforcement}
 
-Imagine two females in a contact population. One readily accepts males of either population; the other tends to accept males of her own. If hybrid offspring have poor reproductive prospects, the second female may leave more grandchildren, provided she can find an acceptable mate. If the difference in behaviour is inherited, the next generation may contain a greater proportion of discriminating females. Repeat the process and costly crosses may become rarer. This strengthening of premating isolation by selection against hybridisation is called *reinforcement*.
+Imagine two females in a contact population. One readily accepts males of either population; the other tends to accept males of her own. If hybrid offspring have poor reproductive prospects, the second female may leave more grandchildren, provided she can find an acceptable mate. If the difference in behaviour is inherited, the next generation may contain a greater proportion of discriminating females. Repeat the process and costly crosses may become rarer. This strengthening of reproductive barriers before fertilisation by selection against costly hybridisation is called *reinforcement*.
 
 Discrimination is not invariably advantageous. A female that rejects an unsuitable male may have no further opportunity to mate. And as costly crosses become rare, the selective advantage of avoiding them diminishes. The process can weaken its own driving force.
 

@@ -11,7 +11,7 @@
 <g fill="#ededed" stroke="#202020" stroke-width="2.5"><rect x="24" y="221" width="185" height="90" rx="8"/><rect x="269" y="221" width="182" height="90" rx="8"/><rect x="511" y="221" width="185" height="90" rx="8"/></g>
 <text x="116" y="247">A + B → AB</text><text x="116" y="274">12 chromosomes</text><text x="116" y="299" font-size="20">Poor pairing</text>
 <text x="360" y="247">AABB</text><text x="360" y="274">24 chromosomes</text><text x="360" y="299" font-size="20">Partners for pairing</text>
-<text x="604" y="247">AB gametes</text><text x="604" y="274">12 chromosomes</text><text x="604" y="299" font-size="20">Regular meiosis</text>
+<text x="604" y="247">AB gametes</text><text x="604" y="274">12 chromosomes</text><text x="604" y="299" font-size="20">If pairing is regular</text>
 <path d="M215 266H260 M457 266H502" stroke="#202020" stroke-width="2.5" marker-end="url(#arrow)" fill="none"/>
 <text x="240" y="213" font-size="20">Double</text>
 <path d="M604 315V340H184V365" stroke="#202020" stroke-width="2.5" marker-end="url(#arrow)" fill="none"/><path d="M604 315V365" stroke="#202020" stroke-width="2.5" stroke-dasharray="7 5" marker-end="url(#arrow)" fill="none"/>

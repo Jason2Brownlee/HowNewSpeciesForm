@@ -140,7 +140,7 @@ Extra: None.
 
 09-hybrids. Compare the finches with a documented plant example. Sketch two routes from mixed ancestry to reproductive isolation. Follow the first few descendants and ask where the next mate comes from. Separate speed of onset from long-term survival.
 
-### [ ] red2 · Review · High · Does the proposed cause explain the split?
+### [x] red2 · Review · High · Does the proposed cause explain the split?
 
 Extra: Only the decisive study or supplement for any disputed transition, plus optional notes.
 
