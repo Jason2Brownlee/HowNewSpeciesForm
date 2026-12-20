@@ -230,8 +230,15 @@ Extra: Optional margin notes or reading report.
 
 Read the manuscript in order, splitting the pass at part boundaries only if context demands it. Cut repetition, repair abrupt changes of scale, give unfamiliar terms a first explanation, and improve dry passages. Preserve the best field detail. Follow the transitions from 03 to 04, 09 to 10, and 14 to 15. Handle reader notes on their merits. Queue targeted research for substantive changes.
 
-### [ ] proof · Edit · Medium · Prepare the Hugo reading copy
+### [x] proof · Edit · Medium · Prepare the Hugo reading copy
 
 Extra: None. Optional screenshots or print sample.
 
 Check the rendered contents and reading order, titles, internal links, figure numbering, legibility at paperback width, captions, terminology, quotes and bibliography coverage. Use Hugo if available, otherwise inspect source and report the limitation. Repair local issues. Summarise the remaining uncertainties and readiness in work/reviews/proof.md. Leave any unresolved material issue as a concrete task followed by a narrow proof of the affected pages.
+
+### [ ] proof-render · Edit · Medium · Verify the rendered reading copy
+
+Extra: Local Hugo build result and screenshots of contents, chapter navigation and figures 1.1, 9.1 and 11.1 at 4.5-inch text width; optionally a print sample of those pages.
+
+Complete only the checks outstanding in work/reviews/proof.md. Verify rendered contents, navigation and representative reference/figure links, and dense figure/caption legibility. Fix demonstrated local defects and narrowly recheck affected pages. Record whether the Hugo reading copy is ready; distinguish this from final paperback typesetting.
+

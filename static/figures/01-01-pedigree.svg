@@ -8,7 +8,7 @@
 <g stroke="#202020" stroke-width="3" fill="none">
 <path d="M276 102H444"/><path d="M360 102V220" marker-end="url(#arrow)"/>
 <path d="M360 102V141H535V181" stroke-dasharray="8 7" marker-end="url(#arrow)"/>
-<path d="M276 243H444"/><path d="M360 102V155H697V320H460V347" marker-end="url(#arrow)"/><path d="M360 243V320H260V347" marker-end="url(#arrow)"/>
+<path d="M276 243H444"/><path d="M360 102V155H697V310H460V362" marker-end="url(#arrow)"/><path d="M360 243V310H260V362" marker-end="url(#arrow)"/>
 <path d="M276 379H444"/><path d="M360 379V453H260V499M360 453H460V499" marker-end="url(#arrow)"/>
 <path d="M276 521H444"/><path d="M360 521V615" marker-end="url(#arrow)"/>
 </g>
@@ -22,9 +22,9 @@
 <g text-anchor="middle">
 <text x="260" y="76">5110</text><text x="460" y="76">Resident</text>
 <text x="260" y="286">Son</text><text x="460" y="286">Resident</text>
-<text x="260" y="352" font-size="20">F2 male</text><text x="460" y="352" font-size="20">F1 daughter</text><text x="360" y="431">Within-family mating</text>
+<text x="240" y="350" text-anchor="end" font-size="20">F2 male</text><text x="480" y="350" text-anchor="start" font-size="20">F1 daughter</text><rect x="215" y="409" width="290" height="29" fill="white"/><text x="360" y="431">Within-family mating</text>
 <text x="260" y="565">Brother</text><text x="460" y="565">Sister</text>
-<text x="360" y="593" font-size="20">Survivors of 2003–04 drought</text>
+<rect x="210" y="574" width="300" height="25" fill="white"/><text x="360" y="593" font-size="20">Survivors of 2003–04 drought</text>
 <text x="360" y="656">Later descendants</text><text x="360" y="687">Lineage grows again</text>
 <text x="607" y="206" font-size="20">Other branch</text><text x="607" y="231" font-size="20">merges with</text><text x="607" y="256" font-size="20">residents</text>
 </g>
