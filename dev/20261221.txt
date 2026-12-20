@@ -1,1 +1,37 @@
 preface
+fascinated in population ecology since doing my masters, a minor thesis
+read a lot of evolution, darwin, others
+read many books on speciation, types, specific species that had been studied
+wrote some tech reports for myself to understand what i wa slearning
+ended up not using a lot of what i learned
+	focused on niching genetic algoithms, synthesizing crowding methods
+never really able to drop the ideas
+i've read many books on evolution over the years, still interested in speciation and adaptive radiations
+i wonder if a close look at the literature can provided the basis for continual diversity in an optimization algorithm, a way of achieving openendedness in search, a problem that resists solution
+
+
+other:
+
+author: Jason Brownlee
+homepage: https://JasonBrownlee.me/
+email: jason.brownlee05@gmail.com
+
+Can develop an author page based on details on https://jasonbrownlee.me/
+copyright year is 2026 and the author
+no acknowledgements
+
+change the website title "An illustrated monograph" to something that better suits the monograph, just title?
+
+no isbn, leave out
+
+repository for the book materials: https://github.com/Jason2Brownlee/HowNewSpeciesForm
+
+Read online: https://jasonbrownlee.me/HowNewSpeciesForm
+
+we will offer downloads of the epub and pdf on the books homepage later, also links to amazon version eventually, prepare these? or add to the relevant task
+
+
+----
+
+simplify the homepage
+

@@ -4,3 +4,8 @@ title = 'How New Species Form'
 disableKinds = ['taxonomy', 'term', 'RSS', 'sitemap']
 [markup.goldmark.parser.attribute]
   title = true
+
+
+[caches]
+  [caches.images]
+    dir = ':cacheDir/images'
