@@ -10,4 +10,4 @@ toc-depth: 2
 # Visible contents is inserted after the preface by merge.py; native nav is always generated.
 toc: false
 epub-title-page: true
-# epub-cover-image: build/cover.jpg
+epub-cover-image: build/cover.jpg
