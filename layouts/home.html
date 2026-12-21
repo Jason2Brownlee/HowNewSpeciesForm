@@ -2,16 +2,23 @@
 <h1>{{ .Title }}</h1>
 <p class="author">Jason Brownlee</p>
 <div class="lead">{{ .Content }}</div>
-<div><img src="figures/HowNewSpeciesFormKindle.png" alt="Cover for How New Species Form Book"></div>
-{{ $epub := fileExists "static/downloads/how-new-species-form.epub" }}
-{{ $pdf := fileExists "static/downloads/how-new-species-form-paperback.pdf" }}
-{{ if or $epub $pdf }}
-<section class="downloads" aria-labelledby="downloads-heading">
-  <h2 id="downloads-heading">Download the book</h2>
-  {{ if $epub }}<a href="{{ "downloads/how-new-species-form.epub" | relURL }}" download>EPUB</a> <small>For e-readers and reading apps</small>{{ end }}
-  {{ if $pdf }}<a href="{{ "downloads/how-new-species-form-paperback.pdf" | relURL }}" download>PDF</a> <small>6 × 9 inch paperback interior</small>{{ end }}
-</section>
-{{ end }}
+<div class="book-editions">
+  <img class="book-cover" src="{{ "figures/HowNewSpeciesFormKindle.png" | relURL }}" alt="Cover of How New Species Form">
+  <div class="edition-links">
+    <h2>Get the book</h2>
+    <a class="amazon-link" href="https://link.amazon/B0a2MX7ct">Kindle edition on Amazon</a>
+    {{/* When available, add the paperback URL and uncomment this link:
+    <a class="amazon-link" href="PAPERBACK_AMAZON_URL">Paperback on Amazon</a>
+    */}}
+    {{ $epub := fileExists "static/downloads/how-new-species-form.epub" }}
+    {{ $pdf := fileExists "static/downloads/how-new-species-form-paperback.pdf" }}
+    {{ if or $epub $pdf }}
+    <p class="free-downloads">Free downloads:
+      {{ if $epub }}<a href="{{ "downloads/how-new-species-form.epub" | relURL }}" download>EPUB</a>{{ end }}{{ if and $epub $pdf }} · {{ end }}{{ if $pdf }}<a href="{{ "downloads/how-new-species-form-paperback.pdf" | relURL }}" download>PDF</a>{{ end }}
+    </p>
+    {{ end }}
+  </div>
+</div>
 <h2>Read online</h2>
 {{ $parts := dict "I" "The Puzzle of Species" "II" "How Populations Split" "III" "The Dynamics of Diversification" "IV" "Bringing It Together" "end" "Reading and Sources" }}
 {{ $last := "" }}

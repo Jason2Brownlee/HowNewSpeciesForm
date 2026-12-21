@@ -24,7 +24,11 @@ main{overflow-wrap:anywhere}
 @media print{header,nav{display:none}body{padding:0}a{color:inherit}h2,h3{break-after:avoid}}
 
 .author{font: .9rem/1.5 system-ui,sans-serif;color:#424b46;margin-top:-.8rem}
-.downloads{border-top:1px solid #b8c5be;border-bottom:1px solid #b8c5be;padding:.8rem 0 1rem;font: .9rem/1.6 system-ui,sans-serif}
-.downloads h2{margin:.2rem 0 .65rem}
-.downloads a{font-weight:600;display:inline-block;margin-right:.5rem}
-.downloads small{display:block;margin-bottom:.5rem;color:#424b46}
+/* Compact homepage editions; chapter illustrations are unaffected. */
+.book-editions{display:flex;align-items:center;gap:1.25rem;margin:1.4rem 0 1.6rem;font:.85rem/1.6 system-ui,sans-serif}
+.book-cover{width:clamp(6rem,28vw,10rem);flex:none;height:auto}
+.edition-links{min-width:0}
+.edition-links h2{font-family:Georgia,serif;font-size:1.2rem;margin:0 0 .5rem}
+.amazon-link{display:block;font-weight:600;margin:.25rem 0}
+.free-downloads{margin:.55rem 0 0;color:#424b46}
+@media(max-width:340px){.book-editions{gap:.75rem}}
