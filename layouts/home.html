@@ -2,6 +2,7 @@
 <h1>{{ .Title }}</h1>
 <p class="author">Jason Brownlee</p>
 <div class="lead">{{ .Content }}</div>
+<div><img src="figures/HowNewSpeciesFormKindle.png" alt="Cover for How New Species Form Book"></div>
 {{ $epub := fileExists "static/downloads/how-new-species-form.epub" }}
 {{ $pdf := fileExists "static/downloads/how-new-species-form-paperback.pdf" }}
 {{ if or $epub $pdf }}
