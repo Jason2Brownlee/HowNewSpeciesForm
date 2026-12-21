@@ -4,7 +4,7 @@ weight = 7
 part = "II"
 +++
 
-A male stickleback in breeding condition courts a female near his nest. His throat may be bright red. But how bright it looks to the female depends on the water through which she sees it, and on her own eyes.
+A male stickleback (a small fish) in breeding condition courts a female near his nest. His throat may be bright red. But how bright it looks to the female depends on the water through which she sees it, and on her own eyes.
 
 Imagine that she passes two nests. At one she sees a brilliant patch of red, at the other a barely distinguishable patch. Would she respond differently to the two males? Now imagine the same encounter in water that transmits a different mixture of wavelengths. The males have not changed, but the signals reaching her have.
 
