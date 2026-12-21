@@ -12,7 +12,7 @@ BASE = Path(".base.json")
 TASK = re.compile(r"^### \[([ x])\] ([a-z0-9-]+) · (\w+) · (Low|Medium|High) · (.+)$", re.M)
 EDIT = re.compile(r"PLAN\.md|(?:work|content)/(?:[a-z0-9_-]+/)*[a-z0-9_-]+\.md|static/figures/[a-z0-9_-]+\.svg")
 FIXED = ["Makefile", "README.md", "WORK.md", "STYLE.md", "hugo.toml",
-         "tools/round.py", "static/book.css", "work/example.svg"]
+         "tools/round.py", "tools/publish_downloads.py", "static/book.css", "work/example.svg"]
 LIMIT = 24 * 1024 * 1024
 
 

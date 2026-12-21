@@ -1,11 +1,22 @@
 {{ define "main" }}
 <h1>{{ .Title }}</h1>
+<p class="author">Jason Brownlee</p>
 <div class="lead">{{ .Content }}</div>
+{{ $epub := fileExists "static/downloads/how-new-species-form.epub" }}
+{{ $pdf := fileExists "static/downloads/how-new-species-form-paperback.pdf" }}
+{{ if or $epub $pdf }}
+<section class="downloads" aria-labelledby="downloads-heading">
+  <h2 id="downloads-heading">Download the book</h2>
+  {{ if $epub }}<a href="{{ "downloads/how-new-species-form.epub" | relURL }}" download>EPUB</a> <small>For e-readers and reading apps</small>{{ end }}
+  {{ if $pdf }}<a href="{{ "downloads/how-new-species-form-paperback.pdf" | relURL }}" download>PDF</a> <small>6 × 9 inch paperback interior</small>{{ end }}
+</section>
+{{ end }}
+<h2>Read online</h2>
 {{ $parts := dict "I" "The Puzzle of Species" "II" "How Populations Split" "III" "The Dynamics of Diversification" "IV" "Bringing It Together" "end" "Reading and Sources" }}
 {{ $last := "" }}
 {{ range site.RegularPages.ByWeight }}
   {{ $p := .Params.part | default "end" }}
-  {{ if ne $last $p }}<h2>{{ if ne $p "end" }}{{ $p }} · {{ end }}{{ index $parts $p }}</h2>{{ $last = $p }}{{ end }}
+  {{ if and (ne $last $p) (ne .Weight -1) }}<h2>{{ if ne $p "end" }}{{ $p }} · {{ end }}{{ index $parts $p }}</h2>{{ $last = $p }}{{ end }}
   <a class="entry" href="{{ .RelPermalink }}">{{ if .Params.part }}<span>{{ printf "%02d" .Weight }}</span>{{ end }}{{ .Title }}</a>
 {{ end }}
 {{ end }}

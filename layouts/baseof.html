@@ -7,7 +7,7 @@
 <link rel="stylesheet" href="{{ "book.css" | relURL }}">
 </head>
 <body>
-<header><a href="{{ site.Home.RelPermalink }}">{{ if .IsHome }}An illustrated monograph{{ else }}{{ site.Title }} · Contents{{ end }}</a></header>
+<header><a href="{{ site.Home.RelPermalink }}">{{ if .IsHome }}{{ site.Title }}{{ else }}{{ site.Title }} · Contents{{ end }}</a></header>
 <main>{{ block "main" . }}{{ end }}</main>
 </body>
 </html>
